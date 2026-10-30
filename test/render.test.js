@@ -147,3 +147,17 @@ test('standalone page keeps its download button and is a full document', () => {
   assert.ok(/^<!doctype html>/i.test(h));
   assert.ok(h.includes('Export staff review (JSON)'));
 });
+
+test('funding tiers and amounts are bullet points, one per sentence or line', () => {
+  const h = page([rec({ money: { amount: 'Up to $250,000 per award', awards: '4 to 10 awards', period: 'up to three years', tiers: 'Track A: up to $100,000. Track B: up to $600,000; Track C: planning grants.\nSecond line' } })]);
+  for (const s of ['<li>Track A: up to $100,000.</li>', '<li>Track B: up to $600,000</li>', '<li>Track C: planning grants.</li>', '<li>Second line</li>', '<li>4 to 10 awards</li>']) assert.ok(h.includes(s), `missing ${s}`);
+});
+test('staff review choices are Strong match, Match, Maybe / TBD and Not relevant', () => {
+  const h = page([rec()]);
+  for (const s of ['Strong match', 'Match', 'Maybe / TBD', 'Not relevant']) assert.ok(h.includes(`>${s}<`), s);
+  assert.ok(!h.includes('>Approved<') && !h.includes('>Rejected<'));
+});
+test('text size buttons are present', () => {
+  const h = page([rec()]);
+  assert.ok(h.includes('id="fsp"') && h.includes('id="fsm"'));
+});

@@ -119,11 +119,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046"
       },
       {
-        "awardee": "SUNY at Buffalo",
-        "pi": "Olga Wodo",
+        "awardee": "Purdue University",
+        "pi": "Alejandro Strachan",
         "year": 2026,
         "title": "Collaborative Research: Disciplinary Improvements: Agentic…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052"
       },
       {
         "awardee": "University of Florida",
@@ -152,7 +152,7 @@
       "https://www.grants.gov/search-results-detail/358036",
       "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531902",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609616",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531903"
@@ -1579,18 +1579,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219"
       },
       {
-        "awardee": "University of Oklahoma Norman Campus",
-        "pi": "Chongle Pan",
-        "year": 2026,
-        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
-      },
-      {
         "awardee": "University of Nebraska-Lincoln",
         "pi": "Matthew Andrews",
         "year": 2026,
         "title": "E-CORE: Nebraska Strengthening Partnerships for Innovation…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252"
+      },
+      {
+        "awardee": "University of Oklahoma Norman Campus",
+        "pi": "Chongle Pan",
+        "year": 2026,
+        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
       },
       {
         "awardee": "University of Puerto Rico Mayaguez",
@@ -1600,11 +1600,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
       },
       {
-        "awardee": "Mayville State University",
-        "pi": "Khwaja Hossain",
+        "awardee": "Valley City State University",
+        "pi": "Hilde van Gijssel",
         "year": 2025,
         "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438106"
       }
     ],
     "seriesNote": "",
@@ -1612,10 +1612,10 @@
       "https://www.grants.gov/search-results-detail/357725",
       "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438106"
     ],
     "warnings": [],
     "notes": [
@@ -3269,18 +3269,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535346"
       },
       {
-        "awardee": "University of Delaware",
-        "pi": "Kami Silk",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): University of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424"
-      },
-      {
         "awardee": "University of South Carolina at Columbia",
         "pi": "Lingyu Yu",
         "year": 2026,
         "title": "EPSCoR Graduate Fellowship Program (EGFP): Empowering STEM…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+      },
+      {
+        "awardee": "University of Delaware",
+        "pi": "Kami Silk",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): University of…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424"
       }
     ],
     "seriesNote": "",
@@ -3290,8 +3290,8 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535346",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424"
     ],
     "warnings": [
       "No deadline posted"

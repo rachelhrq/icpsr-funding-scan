@@ -16,6 +16,21 @@ function contactLine(c) {
   return `<li>${esc(parts.join(' · '))}</li>`;
 }
 
+const REVIEW = [['strong', 'Strong match'], ['match', 'Match'], ['maybe', 'Maybe / TBD'], ['no', 'Not relevant']];
+
+function bulletItems(text) {
+  return String(text || '')
+    .split(/\n+/)
+    .flatMap((line) => line.split(/(?<=[.;])\s+(?=[A-Z($])/))
+    .map((t) => t.replace(/^[\s•\-*]+/, '').replace(/[;]\s*$/, '').trim())
+    .filter(Boolean);
+}
+
+function bulletList(text) {
+  const items = bulletItems(text);
+  return items.length ? `<ul class="amts">${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
+}
+
 function headlineAmount(money) {
   const text = String(money.amount || '');
   if (text.length <= 70) return { headline: text, detail: '' };
@@ -50,9 +65,9 @@ function renderCard(r) {
   ${r.inherited ? `<div class="reasons">${esc(r.inherited)}</div>` : ''}
   <div class="keyfacts">
     <div class="fact"><span class="k">Proposal deadline</span><div class="deadline">${esc(r.deadline.sponsor)}</div>${flagHtml}</div>
-    <div class="fact money"><span class="k">Funding</span><div class="amount">${esc(amt.headline)}</div>${amt.detail ? `<div class="k">${esc(amt.detail)}</div>` : ''}<div class="k">${esc(r.money.awards)} · ${esc(r.money.period)}</div></div>
+    <div class="fact money"><span class="k">Funding</span><div class="amount">${esc(amt.headline)}</div><ul class="amts">${[amt.detail, r.money.awards, r.money.period].filter(Boolean).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>
   </div>
-  <section class="tiers"><h3>Funding tiers and terms</h3><div>${esc(r.money.tiers)}</div></section>
+  <section class="tiers"><h3>Funding tiers and terms</h3>${bulletList(r.money.tiers)}</section>
   ${r.inherited ? `<div class="reasons">${esc(r.inherited)}</div>` : ''}
   <p class="summary">${esc(r.summary)}</p>
   <div class="grid">
@@ -77,18 +92,19 @@ function renderCard(r) {
   </details>
   <footer class="vet">
     <label>Staff review
-      <select class="status"><option value="New">Needs review</option><option value="Approved">Approved</option><option value="Rejected">Rejected</option></select>
+      <select class="status"><option value="none">Not yet reviewed</option>${REVIEW.map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select>
     </label>
-    <input class="notes" type="text" placeholder="Notes or reason for rejecting" aria-label="Notes">
+    <span class="by k" aria-live="polite"></span>
+    <input class="notes" type="text" placeholder="Notes (why it fits or does not)" aria-label="Notes">
   </footer>
 </article>`;
 }
 
-const CSS = `
+const CSS = (`
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--muted:#5f6b7a;--line:#dfe3e8;--accent:#1f5fbf;--on-accent:#fff;--active:#1d7a46;--wait:#9a6700;--flag:#b42318;--chip:#e8eefb}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--line:#2b3441;--accent:#7aa7f0;--on-accent:#10151c;--active:#58c488;--wait:#e0b050;--flag:#ff8a80;--chip:#243049;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--line:#2b3441;--accent:#7aa7f0;--on-accent:#10151c;--active:#58c488;--wait:#e0b050;--flag:#ff8a80;--chip:#243049;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+html{font:17px/1.5 system-ui}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1{font-size:22px;margin:8px 0 2px}.sub{color:var(--muted);margin-bottom:12px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
@@ -111,10 +127,10 @@ ul{margin:4px 0;padding-left:18px}details{margin-top:10px}summary{cursor:pointer
 .vet{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
 .vet .notes{flex:1 1 260px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 .vet select{padding:5px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-.watchh{font-size:18px;margin:28px 0 4px}.watchitem h2{font-size:16px}.card[data-review=Approved]{border-left:4px solid var(--active)}.card[data-review=Rejected]{opacity:.55}
+.watchh{font-size:18px;margin:28px 0 4px}.watchitem h2{font-size:16px}.card[data-review=strong]{border-left:6px solid var(--active)}.card[data-review=match]{border-left:4px solid var(--active)}.card[data-review=maybe]{border-left:4px solid var(--wait)}.card[data-review=no]{opacity:.55}.amts{margin:4px 0;padding-left:20px}.amts li{margin:2px 0}.amount{margin-bottom:2px}.fsz{display:inline-flex;gap:4px;align-items:center}
 #copybox{width:100%;margin:0 0 12px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:12px/1.4 ui-monospace,Menlo,monospace}
 @media print{.bar,.vet{display:none}.card{break-inside:avoid}}
-`;
+`).replace(/font-size:(\d+)px/g, (_, n) => `font-size:${(n / 15).toFixed(3)}rem`);
 
 const EXPORT_DOWNLOAD = `
   document.getElementById('export').addEventListener('click',function(){
@@ -132,16 +148,28 @@ const EXPORT_COPY = `
 
 const JS = `
 (function(){
-  var KEY='icpsr-opps-vetting-v1';
+  var KEY='icpsr-opps-vetting-v2';
+  var LEGACY={New:'none',Approved:'match',Rejected:'no'};
+  function norm(v){v=v||{};var st=LEGACY[v.status]||v.status||'none';return {status:st,notes:v.notes||'',by:v.by||'',at:v.at||''}}
   var embedded=JSON.parse(document.getElementById('vetting').textContent||'{}');
   var saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
   var vet=Object.assign({},embedded,saved);
   var cards=[].slice.call(document.querySelectorAll('.card[data-id]'));
   var filter={state:'all',review:'all',text:''};
+  var shared=null,me='',names={},canWrite=true;
   function persist(){try{localStorage.setItem(KEY,JSON.stringify(vet))}catch(e){}}
+  function docKey(id){var k=String(id).replace(/[^A-Za-z0-9_-]/g,function(c){return '~'+c.charCodeAt(0).toString(16)+'~'});if(k.length>190){var h=0;for(var i=0;i<k.length;i++){h=(h*31+k.charCodeAt(i))|0}k=k.slice(0,150)+'~'+(h>>>0).toString(16)}return k}
+  function stamp(v){var t=v.by?(names[v.by]||'A teammate'):'';if(!t&&!v.at)return '';return (t?t+' · ':'')+(v.at?new Date(v.at).toLocaleDateString():'')}
+  function paint(c){
+    var v=norm(vet[c.dataset.id]);
+    var sel=c.querySelector('.status'),n=c.querySelector('.notes');
+    sel.value=v.status;if(document.activeElement!==n)n.value=v.notes;
+    sel.disabled=n.disabled=!canWrite;
+    c.querySelector('.by').textContent=v.status!=='none'||v.notes?stamp(v):'';
+  }
   function apply(){
     cards.forEach(function(c){
-      var v=vet[c.dataset.id]||{status:'New',notes:''};
+      var v=norm(vet[c.dataset.id]);
       c.dataset.review=v.status;
       var ok=(filter.state==='all'||c.dataset.state===filter.state)&&(filter.review==='all'||v.status===filter.review)&&(!filter.text||c.dataset.text.indexOf(filter.text)>=0);
       c.hidden=!ok;
@@ -149,12 +177,39 @@ const JS = `
     document.getElementById('shown').textContent=cards.filter(function(c){return !c.hidden}).length;
   }
   cards.forEach(function(c){
-    var v=vet[c.dataset.id]||{status:'New',notes:''};
     var sel=c.querySelector('.status'),n=c.querySelector('.notes');
-    sel.value=v.status;n.value=v.notes||'';
-    function save(){vet[c.dataset.id]={status:sel.value,notes:n.value};persist();apply()}
+    paint(c);
+    function save(){
+      var v={status:sel.value,notes:n.value,by:me,at:new Date().toISOString()};
+      vet[c.dataset.id]=v;persist();apply();paint(c);
+      if(shared){shared.doc(docKey(c.dataset.id)).set({id:c.dataset.id,status:v.status,notes:v.notes,by:v.by,at:v.at}).then(function(){setShare('Shared with your team. Saved.')},function(){setShare('Could not save to the shared store. Your choice is kept in this browser only.')})}
+    }
     sel.addEventListener('change',save);n.addEventListener('change',save);
   });
+  function setShare(t){var e=document.getElementById('sharestate');if(e)e.textContent=t}
+  if(window.claude&&claude.use){
+    Promise.all([claude.use('db'),claude.use('user')]).then(function(r){
+      var db=r[0],user=r[1];if(!db)return;
+      shared=db.collection('reviews');
+      var ready=Promise.resolve();
+      if(user){
+        ready=Promise.resolve(user.id()).then(function(id){me=id||''});
+        try{var w=user.can('data.write');if(w===false){canWrite=false}}catch(e){}
+      }
+      ready.then(function(){
+        setShare(canWrite?'Connecting to the shared review store...':'Read-only: ask the page owner for Contributor access to record reviews.');
+        var timer=setTimeout(function(){setShare('Shared store not reachable yet. Showing the choices saved in this browser.')},10000);
+        shared.onSnapshot(function(snap){
+          if(!snap.metadata.fromCache)clearTimeout(timer);
+          var ids={};
+          snap.docs.forEach(function(d){var x=d.data();if(x&&x.id){vet[x.id]=norm(x);if(x.by)ids[x.by]=1}});
+          function finish(){cards.forEach(paint);apply();setShare(canWrite?'Shared with your team: everyone sees the same reviews.':'Read-only: ask the page owner for Contributor access to record reviews.')}
+          var need=Object.keys(ids).filter(function(i){return !names[i]});
+          if(user&&user.profiles&&need.length){Promise.resolve(user.profiles(need)).then(function(ps){need.forEach(function(i){names[i]=(ps&&ps[i]&&ps[i].name)||''});finish()},finish)}else finish();
+        },function(){clearTimeout(timer);setShare('Shared store unavailable. Your choices are kept in this browser only.')});
+      });
+    },function(){});
+  }
   document.querySelectorAll('[data-filter]').forEach(function(b){
     b.addEventListener('click',function(){
       var k=b.dataset.filter.split(':');filter[k[0]]=k[1];
@@ -164,6 +219,11 @@ const JS = `
   });
   document.getElementById('q').addEventListener('input',function(e){filter.text=e.target.value.toLowerCase();apply()});
 __EXPORT__
+  var fs=17;try{fs=Number(localStorage.getItem('icpsr-opps-fs'))||17}catch(e){}
+  function setFs(n){fs=Math.max(13,Math.min(24,n));document.documentElement.style.fontSize=fs+'px';try{localStorage.setItem('icpsr-opps-fs',fs)}catch(e){}}
+  setFs(fs);
+  document.getElementById('fsm').addEventListener('click',function(){setFs(fs-1)});
+  document.getElementById('fsp').addEventListener('click',function(){setFs(fs+1)});
   var firstCard=cards[0];
   var holder=firstCard?firstCard.parentNode:null;
   var watchHead=document.querySelector('.watchh');
@@ -246,12 +306,13 @@ function renderPage(rawRecords, meta, opts = {}) {
   <button class="pill" data-filter="state:Active" aria-pressed="false">Active</button>
   <button class="pill" data-filter="state:Awaiting posting" aria-pressed="false">Awaiting posting</button>
   <button class="pill" data-filter="review:all" aria-pressed="true">Any review</button>
-  <button class="pill" data-filter="review:New" aria-pressed="false">Needs review</button>
-  <button class="pill" data-filter="review:Approved" aria-pressed="false">Approved</button>
-  <button class="pill" data-filter="review:Rejected" aria-pressed="false">Rejected</button>
+  <button class="pill" data-filter="review:none" aria-pressed="false">Not yet reviewed</button>
+  ${REVIEW.map(([k, l]) => `<button class="pill" data-filter="review:${k}" aria-pressed="false">${l}</button>`).join('\n  ')}
   <label class="sortl">Sort <select id="sort"><option value="score">Relevance</option><option value="deadline">Proposal deadline (soonest first)</option><option value="amount">Funding amount (largest first)</option></select></label>
+  <span class="fsz"><button class="pill" id="fsm" aria-label="Smaller text">A&minus;</button><button class="pill" id="fsp" aria-label="Larger text">A+</button></span>
   <button class="pill" id="export">${fragment ? 'Copy staff review (JSON)' : 'Export staff review (JSON)'}</button>
 </div>
+<div id="sharestate" class="k" role="status"></div>
 <textarea id="copybox" rows="8" hidden aria-label="Staff review JSON"></textarea>
 ${records.map(renderCard).join('\n')}
 ${renderWatch((meta.watch || []).map((w) => ({ ...w, url: safeUrl(w.url) })))}

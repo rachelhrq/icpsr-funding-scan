@@ -35,8 +35,8 @@ for (const mode of ['standalone', 'claude.ai page']) test(`${mode}: page script 
     s.value='amount';s.dispatchEvent(new Event('change'));out.byAmount=ids();
     s.value='deadline';s.dispatchEvent(new Event('change'));out.byDeadline=ids();
     s.value='score';s.dispatchEvent(new Event('change'));out.byScore=ids();
-    var first=document.querySelector('.card[data-id="a"]');var sel=first.querySelector('.status');sel.value='Approved';sel.dispatchEvent(new Event('change'));
-    document.querySelector('[data-filter="review:Approved"]').click();out.approved=document.getElementById('shown').textContent;
+    var first=document.querySelector('.card[data-id="a"]');var sel=first.querySelector('.status');sel.value='match';sel.dispatchEvent(new Event('change'));
+    document.querySelector('[data-filter="review:match"]').click();out.approved=document.getElementById('shown').textContent;
     document.querySelector('[data-filter="review:all"]').click();
     document.querySelector('[data-filter="state:Awaiting posting"]').click();out.awaiting=document.getElementById('shown').textContent;
     document.querySelector('[data-filter="state:all"]').click();
