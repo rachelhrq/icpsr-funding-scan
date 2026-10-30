@@ -1,0 +1,44 @@
+name: Weekly funding scan
+
+on:
+  schedule:
+    - cron: '0 11 * * 1'   # Mondays 11:00 UTC (7am Eastern in summer, 6am in winter)
+  workflow_dispatch: {}    # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write          # to save the new results back to the repository
+
+concurrency:
+  group: weekly-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run the tests
+        run: npm test
+
+      - name: Scan for opportunities
+        run: npm run scan
+        env:
+          SAM_KEY: ${{ secrets.SAM_KEY }}   # optional; leave the secret unset to skip SAM.gov
+
+      - name: Save the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output data
+          if git diff --cached --quiet; then
+            echo "No changes this week."
+          else
+            git commit -m "Weekly scan $(date -u +%F)"
+            git push
+          fi

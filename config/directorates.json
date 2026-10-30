@@ -1,0 +1,39 @@
+{
+  "_note": "Typical fields per NSF directorate / NIH institute. WRITTEN BY CLAUDE FROM GENERAL KNOWLEDGE, NOT FROM A SOURCE: staff should correct it. socialScience=true means ICPSR's own field fits directly; false means a partner PI from the listed fields is probably needed. icpsrAwards=true means RePORTER shows past NIH awards to ICPSR/UM data-sharing work from that institute.",
+  "NSF": {
+    "SBE": { "name": "Social, Behavioral and Economic Sciences", "fields": ["sociology", "political science", "economics", "psychology", "anthropology", "demography", "science of science"], "socialScience": true },
+    "CISE": { "name": "Computer and Information Science and Engineering", "fields": ["computer science", "information science", "engineering"], "socialScience": false },
+    "EDU": { "name": "STEM Education", "fields": ["education research", "learning sciences", "STEM education"], "socialScience": true },
+    "ENG": { "name": "Engineering", "fields": ["engineering"], "socialScience": false },
+    "GEO": { "name": "Geosciences", "fields": ["earth, atmospheric and ocean sciences"], "socialScience": false },
+    "BIO": { "name": "Biological Sciences", "fields": ["biology", "ecology", "neuroscience"], "socialScience": false },
+    "MPS": { "name": "Mathematical and Physical Sciences", "fields": ["mathematics", "physics", "chemistry", "astronomy", "materials"], "socialScience": false },
+    "TIP": { "name": "Technology, Innovation and Partnerships", "fields": ["translation", "entrepreneurship", "regional innovation"], "socialScience": false },
+    "OD": { "name": "Office of the Director", "fields": ["cross-cutting (EPSCoR, public access, infrastructure)"], "socialScience": false }
+  },
+  "NIH": {
+    "NIA": { "name": "National Institute on Aging", "fields": ["aging research", "gerontology", "demography", "behavioral and social science"], "socialScience": true, "icpsrAwards": true },
+    "NICHD": { "name": "Child Health and Human Development", "fields": ["child and family health", "population studies", "demography", "developmental science"], "socialScience": true, "icpsrAwards": true },
+    "NIMHD": { "name": "Minority Health and Health Disparities", "fields": ["health disparities", "social determinants of health"], "socialScience": true },
+    "NIGMS": { "name": "General Medical Sciences", "fields": ["basic biomedical science", "data science for biomedicine"], "socialScience": false, "icpsrAwards": true },
+    "NLM": { "name": "National Library of Medicine", "fields": ["biomedical informatics", "library and information science", "data science"], "socialScience": false, "icpsrAwards": true },
+    "FIC": { "name": "Fogarty International Center", "fields": ["global health", "international research training"], "socialScience": true, "icpsrAwards": true },
+    "NIDA": { "name": "National Institute on Drug Abuse", "fields": ["substance use", "neuroscience", "behavioral science"], "socialScience": true },
+    "NIMH": { "name": "National Institute of Mental Health", "fields": ["mental health", "neuroscience", "psychology"], "socialScience": true },
+    "NIAAA": { "name": "Alcohol Abuse and Alcoholism", "fields": ["alcohol research", "behavioral science"], "socialScience": true },
+    "NHGRI": { "name": "Human Genome Research Institute", "fields": ["genomics", "bioinformatics"], "socialScience": false },
+    "NCI": { "name": "National Cancer Institute", "fields": ["cancer research", "population science"], "socialScience": false },
+    "NHLBI": { "name": "Heart, Lung, and Blood Institute", "fields": ["cardiovascular and pulmonary research"], "socialScience": false },
+    "NIDDK": { "name": "Diabetes and Digestive and Kidney Diseases", "fields": ["diabetes", "kidney and digestive disease research"], "socialScience": false },
+    "NEI": { "name": "National Eye Institute", "fields": ["vision research"], "socialScience": false },
+    "NIAMS": { "name": "Arthritis and Musculoskeletal and Skin Diseases", "fields": ["musculoskeletal and skin disease research"], "socialScience": false },
+    "NIBIB": { "name": "Biomedical Imaging and Bioengineering", "fields": ["imaging", "bioengineering"], "socialScience": false },
+    "NIDCR": { "name": "Dental and Craniofacial Research", "fields": ["oral health research"], "socialScience": false },
+    "NIDCD": { "name": "Deafness and Other Communication Disorders", "fields": ["hearing, speech and language research"], "socialScience": false },
+    "NIEHS": { "name": "Environmental Health Sciences", "fields": ["environmental health"], "socialScience": false },
+    "NINDS": { "name": "Neurological Disorders and Stroke", "fields": ["neuroscience"], "socialScience": false },
+    "NCCIH": { "name": "Complementary and Integrative Health", "fields": ["integrative health research"], "socialScience": false },
+    "NIAID": { "name": "Allergy and Infectious Diseases", "fields": ["infectious disease", "immunology"], "socialScience": false },
+    "ODSS": { "name": "Office of Data Science Strategy", "fields": ["data science", "data repositories and infrastructure"], "socialScience": false }
+  }
+}

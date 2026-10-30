@@ -1,0 +1,13 @@
+{
+  "fullReview": {
+    "label": "ORSP Full Review: send final proposal + PAF by",
+    "businessDaysBefore": 4
+  },
+  "limitedReview": {
+    "label": "ORSP Limited Review cutoff (9AM ET)",
+    "businessDaysBefore": 1
+  },
+  "submissionCloseTime": "5PM ET on the Submission Deadline date",
+  "hideAfter": "sponsorDeadline",
+  "_hideAfter_note": "'sponsorDeadline' lists a call until its actual proposal deadline passes (ORSP dates are shown and a warning appears if the ORSP cutoff has passed). 'fullReview' hides a call once the ORSP Full Review cutoff has passed."
+}

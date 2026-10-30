@@ -1,0 +1,47 @@
+{
+  "_note": "Programs that fund an individual researcher or faculty member are excluded: ICPSR seeks organizational funding to modernize and grow. Tune these lists as staff reject items. Programs aimed at identity groups or place-based populations (for example African American, tribal and Native, Hispanic-serving, women-focused, rural) are also excluded; ICPSR seeks broad data-infrastructure funding.",
+  "individualTypePattern": "^individuals?$",
+  "titlePatterns": [
+    "\\bfellow(?:ship|ships|s)?\\b",
+    "\\bearly[- ]career\\b",
+    "\\bcareer development\\b",
+    "\\byoung investigator",
+    "\\bnew investigator",
+    "\\bpostdoc(?:toral)?\\b",
+    "\\bdissertation\\b",
+    "\\bscholars?\\b",
+    "\\bmentored\\b",
+    "\\bCAREER:",
+    "\\bindividual (?:award|grant|investigator)"
+  ],
+  "identityTitlePatterns": [
+    "\\bafrican[- ]american\\b",
+    "\\bblack\\b",
+    "\\bhispanic\\b",
+    "\\blatino\\b",
+    "\\blatina\\b",
+    "\\blatinx\\b",
+    "\\bnative american\\b",
+    "\\bamerican indian\\b",
+    "\\balaska native\\b",
+    "\\bnative hawaiian\\b",
+    "\\bpacific islander\\b",
+    "\\bindigenous\\b",
+    "\\btribal\\b",
+    "\\btribes?\\b",
+    "\\basian american\\b",
+    "\\bhbcus?\\b",
+    "\\bminority[- ]serving\\b",
+    "\\bwomen\\b",
+    "\\bgirls\\b",
+    "\\blgbtq",
+    "\\bveterans?\\b",
+    "\\brural\\b",
+    "\\bappalachia(?:n)?\\b",
+    "\\bcolonias\\b"
+  ],
+  "identityDescriptionPatterns": [
+    "\\b(?:only|exclusively|solely)\\b[^.]{0,100}\\b(?:federally recognized tribes|tribal|tribes|native american|alaska native|native hawaiian|african american|hispanic|rural)\\b",
+    "\\b(?:open|limited|restricted) (?:only )?to\\b[^.]{0,100}\\b(?:federally recognized tribes|tribal governments|tribal organizations|rural communities)\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_note": "Grants.gov agency codes to sweep completely (every open opportunity, then scored). NIH and NSF are covered by the keyword search; DoD is left out because it has hundreds of unrelated postings. Patterns are regular expressions matched against Grants.gov sub-agency codes. BLS and CMS contracts are on SAM.gov, not Grants.gov. NPS covers preservation programs; IMLS and NEH cover libraries, archives and humanities collections.",
+  "include": [
+    "^USDOJ-",
+    "^ED($|-)",
+    "^HHS-ACF",
+    "^HHS-ACL",
+    "^HHS-CDC",
+    "^HHS-CMS",
+    "^HHS-AHRQ",
+    "^HHS-HRSA",
+    "^DOT",
+    "^DOL",
+    "^IMLS$",
+    "^NEH$",
+    "^DOI-NPS$"
+  ]
+}

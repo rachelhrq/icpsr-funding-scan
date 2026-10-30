@@ -1,0 +1,125 @@
+{
+  "_note": "Sources with no feed or API. The scan checks each page loads, matches your keywords on it, shows deadline-style lines, and flags changes. Notes come from web research on 2026-10-30; verify on the funder's site. Add URLs for: Sloan and Omidyar (block automated checks), Overdeck, Arthur Vining Davis, Toyota Research Institute, DFG, and any other funder.",
+  "sources": [
+    {
+      "name": "Arnold Ventures: requests for proposals",
+      "type": "Foundation",
+      "url": "https://www.arnoldventures.org/grantees",
+      "note": "RFP hub. Arnold Ventures says it does not currently accept unsolicited proposals."
+    },
+    {
+      "name": "Arnold Ventures: evidence and evaluation RFPs",
+      "type": "Foundation",
+      "url": "https://www.arnoldventures.org/evidence-evaluation-rfps",
+      "note": "Evidence and evaluation RFPs; several 2026 rounds were closed."
+    },
+    {
+      "name": "Schmidt Sciences: opportunities",
+      "type": "Foundation",
+      "url": "https://www.schmidtsciences.org/opportunities/",
+      "note": "Lists open calls. Says it does not accept unsolicited proposals; at most two proposals per PI per open call."
+    },
+    {
+      "name": "Spencer Foundation: application deadlines",
+      "type": "Foundation",
+      "url": "https://www.spencer.org/application-deadlines",
+      "note": "Education research grants; most cycles were listed as closed in October 2026."
+    },
+    {
+      "name": "Mellon Foundation: for grant seekers",
+      "type": "Foundation",
+      "url": "https://www.mellon.org/resources/for-grant-seekers",
+      "note": "Mostly invitation-only, with occasional open calls."
+    },
+    {
+      "name": "PCORI: funding opportunities",
+      "type": "Foundation",
+      "url": "https://www.pcori.org/funding-opportunities",
+      "note": "Patient-centered outcomes research funding announcements."
+    },
+    {
+      "name": "MDOT Research Administration",
+      "type": "State of Michigan",
+      "url": "https://www.michigan.gov/mdot/programs/research",
+      "note": "Research RFPs. A MILogin account is needed to view and submit; some RFPs are limited to Michigan universities. Email subscription: SPRII RFP Announcements. The FY2027-2029 solicitation was planned to begin October 2026."
+    },
+    {
+      "name": "MDHHS newsroom (grant funding opportunities)",
+      "type": "State of Michigan",
+      "url": "https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom",
+      "note": "MDHHS announces its competitive grant funding opportunities here; applications go through EGrAMS. Mostly service grants."
+    },
+    {
+      "name": "State of Michigan bids: SIGMA vendor system",
+      "type": "State of Michigan",
+      "url": "https://www.michigan.gov/SIGMAVSS",
+      "note": "Bids over $50,000 are posted in SIGMA VSS, which needs a registered account. This landing page is public."
+    },
+    {
+      "name": "State of Michigan Vendor Opportunity Dashboard",
+      "type": "State of Michigan",
+      "url": "https://www.michigan.gov/dtmb/procurement/contractconnect/vendor-opportunity-dashboard",
+      "note": "Forecast of planned state procurements, updated Mondays. It is an embedded dashboard, so open it in a browser."
+    },
+    {
+      "name": "MI Funding Hub",
+      "type": "State of Michigan",
+      "url": "https://mifundinghub.org/find-funding/",
+      "note": "Statewide search of state and federal grants, built for local governments. Filter by applicant type 'Public and State controlled institution of higher education'. The table loads with scripts, so use a browser."
+    },
+    {
+      "name": "MacArthur Foundation",
+      "type": "Foundation",
+      "url": "https://www.macfound.org/",
+      "note": "Gave the Data Rescue Project $100,000 in November 2025 for cloud storage of rescued federal data (per the project's own announcement). Check the site for current open programs."
+    },
+    {
+      "name": "Invest in Open Infrastructure",
+      "type": "Foundation",
+      "url": "https://investinopen.org/",
+      "note": "Funds open research infrastructure; ran an Open Infrastructure Fund call in 2023 ($5,000 to $25,000). Received $1M from the Mellon Foundation in 2023. Check for new calls."
+    },
+    {
+      "name": "CLIR grants (Council on Library and Information Resources)",
+      "type": "Foundation",
+      "url": "https://www.clir.org/fund/",
+      "note": "Grants for libraries and archives; check which programs are open and whether data stewardship fits."
+    },
+    {
+      "name": "Data Rescue Project",
+      "type": "Peer organization",
+      "url": "https://www.datarescueproject.org/",
+      "note": "Not a funder. Coordinates volunteer rescue of at-risk U.S. federal data, and ICPSR's DataLumos is named as a place to contribute federal data. Watch for funding partners and announcements."
+    },
+    {
+      "name": "IMLS: grants available",
+      "type": "Federal (other)",
+      "url": "https://www.imls.gov/grants/available",
+      "note": "Libraries and museums. IMLS opportunities on Grants.gov are also swept by the scan."
+    },
+    {
+      "name": "NEH: grants",
+      "type": "Federal (other)",
+      "url": "https://www.neh.gov/grants",
+      "note": "Humanities collections and preservation programs (for example Collections Stewardship). NEH opportunities on Grants.gov are also swept by the scan."
+    },
+    {
+      "name": "NHPRC (National Archives): funding opportunities",
+      "type": "Federal (other)",
+      "url": "https://www.archives.gov/nhprc/announcement",
+      "note": "Historical records and archives grants. Not listed on Grants.gov, so this page is the way to see them."
+    },
+    {
+      "name": "NEH: Collections Stewardship program page",
+      "type": "Federal (other)",
+      "url": "https://www.neh.gov/program/collections-stewardship",
+      "note": "$50,000 to $500,000 for preserving and providing access to humanities collections. Deadlines seen: May 11, 2026 (passed) and December 15, 2026."
+    },
+    {
+      "name": "Michigan State Historical Records Advisory Board (Save Michigan History)",
+      "type": "State of Michigan",
+      "url": "https://www.michigan.gov/archivesofmichigan/mshrab",
+      "note": "Regrants for records preservation, in the past up to $2,000 each for smaller organizations (2016 information; check current amounts). The Archives of Michigan received a $274,000 Mellon Foundation grant in February 2026 to expand the program. Mostly a partnership route, not a fit for large awards."
+    }
+  ]
+}

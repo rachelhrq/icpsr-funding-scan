@@ -1,0 +1,59 @@
+// Runs the generated page in a real headless Chrome (skipped when Chrome is not installed).
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { spawnSync } = require('node:child_process');
+const { renderPage } = require('../src/render');
+
+const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const rec = (id, o = {}) => ({
+  id, title: `Opportunity ${id}`, funder: 'NSF', url: 'https://www.grants.gov/x', programUrl: '', directorate: '', fieldsNote: '', state: 'Active', stateReasons: [],
+  deadline: { sponsor: 'x', sponsorIso: '2027-01-01', warnings: [] },
+  money: { amount: 'a', amountValue: 100, awards: '1', period: 'p', tiers: 't' }, summary: `summary ${id}`, eligibility: 'e', piEligibility: '', inherited: '',
+  whyFit: { terms: [], projects: [] }, score: 1, officer: {}, contacts: [], grantees: [], seriesNote: '', sources: [], warnings: [], notes: [], ...o,
+});
+const watch = [{ name: 'A source', type: 'Foundation', url: 'https://example.org', note: '', status: 'Readable', title: '', matches: [], score: 0, highlights: [], changed: false }];
+
+for (const mode of ['standalone', 'claude.ai page']) test(`${mode}: page script runs without errors; sort, filters, search and staff review work in a real browser`, { skip: !fs.existsSync(CHROME) && 'Chrome not installed' }, () => {
+  const records = [
+    rec('a', { score: 3, money: { amount: 'a', amountValue: 500, awards: '1', period: 'p', tiers: 't' }, deadline: { sponsor: 'x', sponsorIso: '2027-03-01', warnings: [] } }),
+    rec('b', { score: 9, money: { amount: 'b', amountValue: 9000, awards: '1', period: 'p', tiers: 't' }, deadline: { sponsor: 'x', sponsorIso: '2027-01-01', warnings: [] } }),
+    rec('c', { score: 6, state: 'Awaiting posting', title: 'FAIR curation call', money: { amount: 'c', amountValue: null, awards: '1', period: 'p', tiers: 't' }, deadline: { sponsor: 'No deadline posted', sponsorIso: null, warnings: [] } }),
+  ];
+  const fragment = mode !== 'standalone';
+  const rendered = renderPage(records, { generatedAt: 'today', vetting: {}, watch }, { fragment });
+  const html = fragment ? `<!doctype html><html><head><meta charset="utf-8"></head><body>${rendered}</body></html>` : rendered;
+  const harness = `<script>(function(){
+    window.__errs=[];window.onerror=function(m){window.__errs.push(m)};
+  })()</script>`;
+  const driver = `<script>setTimeout(function(){
+    var out={errs:window.__errs};
+    var ids=function(){return [].slice.call(document.querySelectorAll('.card[data-id]')).map(function(c){return c.dataset.id})};
+    var s=document.getElementById('sort');
+    s.value='amount';s.dispatchEvent(new Event('change'));out.byAmount=ids();
+    s.value='deadline';s.dispatchEvent(new Event('change'));out.byDeadline=ids();
+    s.value='score';s.dispatchEvent(new Event('change'));out.byScore=ids();
+    var first=document.querySelector('.card[data-id="a"]');var sel=first.querySelector('.status');sel.value='Approved';sel.dispatchEvent(new Event('change'));
+    document.querySelector('[data-filter="review:Approved"]').click();out.approved=document.getElementById('shown').textContent;
+    document.querySelector('[data-filter="review:all"]').click();
+    document.querySelector('[data-filter="state:Awaiting posting"]').click();out.awaiting=document.getElementById('shown').textContent;
+    document.querySelector('[data-filter="state:all"]').click();
+    var q=document.getElementById('q');q.value='fair';q.dispatchEvent(new Event('input'));out.search=document.getElementById('shown').textContent;
+    document.title='RESULT '+JSON.stringify(out);
+  },300)</script>`;
+  const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'icpsr-page-')), 'page.html');
+  fs.writeFileSync(file, html.replace('<head>', '<head>' + harness).replace('</body>', driver + '</body>'));
+  const run = spawnSync(CHROME, ['--headless=new', '--disable-gpu', '--no-sandbox', '--virtual-time-budget=4000', '--dump-dom', 'file://' + file], { encoding: 'utf8', timeout: 60000 });
+  const m = /<title>RESULT (.*?)<\/title>/.exec(run.stdout);
+  assert.ok(m, 'page did not report results');
+  const r = JSON.parse(m[1]);
+  assert.deepStrictEqual(r.errs, []);
+  assert.deepStrictEqual(r.byAmount, ['b', 'a', 'c']);
+  assert.deepStrictEqual(r.byDeadline, ['b', 'a', 'c']);
+  assert.deepStrictEqual(r.byScore, ['b', 'c', 'a']);
+  assert.strictEqual(r.approved, '1');
+  assert.strictEqual(r.awaiting, '1');
+  assert.strictEqual(r.search, '1');
+});

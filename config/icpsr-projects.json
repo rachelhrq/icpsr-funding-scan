@@ -1,0 +1,11 @@
+{
+  "_note": "Seeded from NIH RePORTER (UM awards mentioning ICPSR) and projects named by the user. Staff must confirm which are ICPSR-led and fill in contacts. keywords are matched against the opportunity title and text.",
+  "projects": [
+    { "project": "NICHD Data Sharing for Demographic Research (DSDR), R24HD048404", "keywords": ["demographic", "data sharing and archiving", "population research", "demographic research infrastructure"], "contact": "(staff to fill in)", "source": "RePORTER; ends 2027-04-30" },
+    { "project": "NIA SBE Consortium Coordinating Center, U24AG076462", "keywords": ["aging", "social, behavioral", "coordinating center", "gerontology"], "contact": "(staff to fill in)", "source": "RePORTER; ends 2027-05-31" },
+    { "project": "NIGMS science-of-science data reuse, R01GM158694", "keywords": ["science of science", "data reuse", "scientific discovery"], "contact": "(staff to fill in)", "source": "RePORTER; ends 2027-08-31" },
+    { "project": "NACJD (National Archive of Criminal Justice Data)", "keywords": ["criminal justice", "justice statistics", "crime"], "contact": "(staff to fill in)", "source": "named by user" },
+    { "project": "CFData", "keywords": ["child care", "early care and education", "family"], "contact": "(staff to fill in)", "source": "named by user" },
+    { "project": "ICPSR general repository services", "keywords": ["data repository", "data curation", "data preservation", "FAIR", "metadata", "restricted data", "secure data enclave"], "contact": "(staff to fill in)", "source": "ICPSR core mission" }
+  ]
+}

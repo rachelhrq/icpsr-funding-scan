@@ -1,0 +1,134 @@
+{
+  "weights": {
+    "infrastructure": 3,
+    "domain": 2,
+    "emerging": 2,
+    "funder": 3,
+    "top": 8,
+    "core": 5,
+    "archives": 4
+  },
+  "keywords": {
+    "top": [
+      "data curation",
+      "digital curation",
+      "data preservation",
+      "digital preservation",
+      "long-term preservation"
+    ],
+    "core": [
+      {
+        "anyOf": [
+          {
+            "term": "FAIR",
+            "caseSensitive": true
+          },
+          "FAIR data",
+          "FAIR principles",
+          "findable, accessible, interoperable",
+          "findable accessible interoperable"
+        ]
+      },
+      "metadata"
+    ],
+    "archives": [
+      {
+        "anyOf": [
+          "archives",
+          "archivists",
+          {
+            "term": "archive",
+            "titleOnly": true
+          },
+          {
+            "term": "archival",
+            "titleOnly": true
+          }
+        ]
+      },
+      {
+        "anyOf": [
+          "collections stewardship",
+          "collections care",
+          "at-risk collections",
+          "preservation and access",
+          "access to collections",
+          "special collections",
+          "digital collections"
+        ]
+      },
+      {
+        "anyOf": [
+          "digitization",
+          "digitizing",
+          "digitisation",
+          "digitising"
+        ]
+      },
+      "historical records",
+      "historic records",
+      "oral history",
+      "born-digital",
+      "cultural heritage",
+      "records preservation",
+      "digital stewardship"
+    ],
+    "infrastructure": [
+      "data archiving",
+      "data repository",
+      "restricted data access",
+      "data governance",
+      "data management plan",
+      "data sharing",
+      "secure data enclave",
+      "data privacy",
+      "data infrastructure",
+      "cyberinfrastructure",
+      "data linkage",
+      "data harmonizing",
+      "data harmonization",
+      "repository services",
+      {
+        "allOf": [
+          "data infrastructure",
+          "social science"
+        ]
+      },
+      {
+        "allOf": [
+          "AI",
+          "data curation"
+        ]
+      },
+      {
+        "allOf": [
+          "cyberinfrastructure",
+          "social science"
+        ]
+      }
+    ],
+    "domain": [
+      "social science research",
+      "social and behavioral science",
+      "longitudinal study",
+      "panel data",
+      "population research",
+      "health research",
+      "aging data",
+      "gerontology",
+      "maternal and child health",
+      "public health datasets",
+      "criminal justice data",
+      "education research",
+      "early childhood development",
+      "evidence-based policy"
+    ],
+    "emerging": [
+      "AI-enabled curation",
+      "social media research data",
+      "evolving data",
+      "machine-readable metadata",
+      "computational social science"
+    ]
+  }
+}
