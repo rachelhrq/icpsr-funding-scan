@@ -1579,18 +1579,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219"
       },
       {
-        "awardee": "University of Nebraska-Lincoln",
-        "pi": "Matthew Andrews",
-        "year": 2026,
-        "title": "E-CORE: Nebraska Strengthening Partnerships for Innovation…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252"
-      },
-      {
         "awardee": "University of Oklahoma Norman Campus",
         "pi": "Chongle Pan",
         "year": 2026,
         "title": "Collaborative Research: E-CORE: Oklahoma Research…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
+      },
+      {
+        "awardee": "University of Nebraska-Lincoln",
+        "pi": "Matthew Andrews",
+        "year": 2026,
+        "title": "E-CORE: Nebraska Strengthening Partnerships for Innovation…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252"
       },
       {
         "awardee": "University of Puerto Rico Mayaguez",
@@ -1600,11 +1600,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
       },
       {
-        "awardee": "Valley City State University",
-        "pi": "Hilde van Gijssel",
+        "awardee": "Mayville State University",
+        "pi": "Khwaja Hossain",
         "year": 2025,
         "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438106"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
       }
     ],
     "seriesNote": "",
@@ -1612,10 +1612,10 @@
       "https://www.grants.gov/search-results-detail/357725",
       "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438106"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
     ],
     "warnings": [],
     "notes": [
@@ -3644,11 +3644,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "University of California-Santa Barbara",
-        "pi": "Kathy Baylis",
+        "awardee": "University of Minnesota-Twin Cities",
+        "pi": "Yiling Zhang",
         "year": 2026,
-        "title": "Collaborative Research: GCR: A new scientific framework for…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+        "title": "Data-Driven Infrastructure Planning for Uncertain and…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534745"
       }
     ],
     "seriesNote": "",
@@ -3659,7 +3659,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534745"
     ],
     "warnings": [
       "No deadline posted"
@@ -3753,11 +3753,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547"
       },
       {
-        "awardee": "Emory University",
-        "pi": "Joseph Sutherland",
+        "awardee": "Washington University",
+        "pi": "Daniel Butler",
         "year": 2025,
         "title": "Collaborative Research: The State of the State: Archival…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209"
       },
       {
         "awardee": "University of Illinois at Chicago",
@@ -3774,7 +3774,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2554173",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445924",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534667"
     ],
     "warnings": [
