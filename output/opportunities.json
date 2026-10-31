@@ -119,11 +119,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046"
       },
       {
-        "awardee": "Purdue University",
-        "pi": "Alejandro Strachan",
+        "awardee": "SUNY at Buffalo",
+        "pi": "Olga Wodo",
         "year": 2026,
         "title": "Collaborative Research: Disciplinary Improvements: Agentic…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051"
       },
       {
         "awardee": "University of Florida",
@@ -152,7 +152,7 @@
       "https://www.grants.gov/search-results-detail/358036",
       "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531902",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609616",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531903"
@@ -375,18 +375,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693"
       },
       {
-        "awardee": "New York University",
-        "pi": "Justin Cappos",
-        "year": 2026,
-        "title": "CICI: TCR: Improving Computational Research Reproducibility",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
-      },
-      {
         "awardee": "University of Southern California",
         "pi": "Mengyuan Li",
         "year": 2026,
         "title": "CICI: UCSS: FILOLI: Auditable and Side-Channel-Resilient…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950"
+      },
+      {
+        "awardee": "New York University",
+        "pi": "Justin Cappos",
+        "year": 2026,
+        "title": "CICI: TCR: Improving Computational Research Reproducibility",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
       },
       {
         "awardee": "University of Illinois at Urbana-Champaign",
@@ -402,8 +402,8 @@
       "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
     ],
     "warnings": [],
@@ -1579,18 +1579,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219"
       },
       {
-        "awardee": "University of Oklahoma Norman Campus",
-        "pi": "Chongle Pan",
-        "year": 2026,
-        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
-      },
-      {
         "awardee": "University of Nebraska-Lincoln",
         "pi": "Matthew Andrews",
         "year": 2026,
         "title": "E-CORE: Nebraska Strengthening Partnerships for Innovation…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252"
+      },
+      {
+        "awardee": "University of Oklahoma Norman Campus",
+        "pi": "Chongle Pan",
+        "year": 2026,
+        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
       },
       {
         "awardee": "University of Puerto Rico Mayaguez",
@@ -1600,11 +1600,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
       },
       {
-        "awardee": "Mayville State University",
-        "pi": "Khwaja Hossain",
+        "awardee": "University of North Dakota Main Campus",
+        "pi": "Van Doze",
         "year": 2025,
         "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438110"
       }
     ],
     "seriesNote": "",
@@ -1612,10 +1612,10 @@
       "https://www.grants.gov/search-results-detail/357725",
       "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438110"
     ],
     "warnings": [],
     "notes": [
@@ -2926,18 +2926,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Loyola University of Chicago",
-        "pi": "George Thiruvathukal",
-        "year": 2025,
-        "title": "Collaborative Research: Planning: CROSS: Building a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309"
-      },
-      {
         "awardee": "Virginia Polytechnic Institute and State University",
         "pi": "Qin Zhu",
         "year": 2025,
         "title": "EAGER: Securing AI Research: Developing and Validating a…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
+      },
+      {
+        "awardee": "Purdue University",
+        "pi": "James Davis",
+        "year": 2025,
+        "title": "Collaborative Research: Planning: CROSS: Building a…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
       },
       {
         "awardee": "Michigan Technological University",
@@ -2952,8 +2952,8 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
     "warnings": [
@@ -3153,18 +3153,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612"
       },
       {
-        "awardee": "University of Wisconsin-Madison",
-        "pi": "Wenxiao Pan",
-        "year": 2026,
-        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
-      },
-      {
         "awardee": "Northwestern University at Chicago",
         "pi": "Bahador Bahmani",
         "year": 2026,
         "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
+      },
+      {
+        "awardee": "University of Wisconsin-Madison",
+        "pi": "Wenxiao Pan",
+        "year": 2026,
+        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
       },
       {
         "awardee": "Pennsylvania State Univ University Park",
@@ -3186,8 +3186,8 @@
       "https://www.grants.gov/search-results-detail/356055",
       "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552620",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2614637"
     ],
@@ -3276,11 +3276,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
       },
       {
-        "awardee": "University of Delaware",
-        "pi": "Kami Silk",
+        "awardee": "Louisiana Tech University",
+        "pi": "Collin Wick",
         "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): University of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424"
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Research…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
       }
     ],
     "seriesNote": "",
@@ -3291,7 +3291,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535346",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535424"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
     ],
     "warnings": [
       "No deadline posted"
@@ -3425,18 +3425,18 @@
     "contacts": [],
     "grantees": [
       {
-        "awardee": "Drexel University",
-        "pi": "Fernanda Cruz Rios",
-        "year": 2026,
-        "title": "NLI: Research: LEAPS - Leading the Engineering Profession…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579"
-      },
-      {
         "awardee": "University of Nebraska-Lincoln",
         "pi": "Yunping Liang",
         "year": 2026,
         "title": "Collaborative Research: NLI: Design and Development…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625589"
+      },
+      {
+        "awardee": "Drexel University",
+        "pi": "Fernanda Cruz Rios",
+        "year": 2026,
+        "title": "NLI: Research: LEAPS - Leading the Engineering Profession…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579"
       },
       {
         "awardee": "University of Florida",
@@ -3464,8 +3464,8 @@
     "sources": [
       "https://www.grants.gov/search-results-detail/350230",
       "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625589",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
@@ -3644,11 +3644,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "University of Minnesota-Twin Cities",
-        "pi": "Yiling Zhang",
+        "awardee": "University of California-Santa Barbara",
+        "pi": "Kathy Baylis",
         "year": 2026,
-        "title": "Data-Driven Infrastructure Planning for Uncertain and…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534745"
+        "title": "Collaborative Research: GCR: A new scientific framework for…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
       }
     ],
     "seriesNote": "",
@@ -3659,7 +3659,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534745"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
     ],
     "warnings": [
       "No deadline posted"
@@ -3753,11 +3753,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547"
       },
       {
-        "awardee": "Washington University",
-        "pi": "Daniel Butler",
+        "awardee": "Emory University",
+        "pi": "Joseph Sutherland",
         "year": 2025,
         "title": "Collaborative Research: The State of the State: Archival…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210"
       },
       {
         "awardee": "University of Illinois at Chicago",
@@ -3774,7 +3774,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2554173",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445924",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534667"
     ],
     "warnings": [

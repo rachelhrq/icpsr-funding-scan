@@ -1,0 +1,16 @@
+{
+  "_help": "Proposals we know by name and want to wait for. Add one object per program. 'name' is what staff see. 'search' (optional) is the plain phrase sent to Grants.gov; if left out, the name without anything in parentheses is used. 'aliases' (optional) are other titles it may appear under. 'mustInclude' (optional) are words the title must contain, to tell look-alike programs apart (for example U24 versus R24). 'funder' and 'notes' are shown on the page.",
+  "proposals": [
+    {
+      "name": "Mid-scale Research Infrastructure-1 (MSRI-1)",
+      "funder": "NSF",
+      "search": ["Mid-scale Research Infrastructure-1"],
+      "aliases": ["MSRI-1", "Mid-scale RI-1"]
+    },
+    {
+      "name": "Enhancement and Management of Established Biomedical Data Repositories and Knowledgebases (U24 Clinical Trial Not Allowed)",
+      "funder": "NIH",
+      "mustInclude": ["U24"]
+    }
+  ]
+}

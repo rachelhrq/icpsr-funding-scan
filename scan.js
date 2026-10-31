@@ -20,6 +20,7 @@ const { searchTerms } = require('./src/search-terms');
 const { sweepCodes } = require('./src/agency-sweep');
 const federalAgencies = require('./config/federal-agencies.json');
 const { classifyFetch, analyzeWatchPage } = require('./src/watch');
+const { searchPhrases, summarizeNamed } = require('./src/named');
 
 const kw = require('./config/keywords.json');
 const config = { keywords: kw.keywords, weights: kw.weights, funders: require('./config/funders.json') };
@@ -154,6 +155,20 @@ async function watchList() {
   return items.sort((a, b) => Number(b.changed) - Number(a.changed) || b.score - a.score);
 }
 
+async function namedWatch() {
+  const entries = require('./config/named-watch.json').proposals;
+  return pool(entries, 2, async (e) => {
+    const hits = new Map(); let failed = 0;
+    for (const phrase of searchPhrases(e)) {
+      const j = await post('https://api.grants.gov/v1/api/search2', { keyword: phrase, oppStatuses: 'forecasted|posted|closed|archived', rows: 25 });
+      const c = checkGrantsGovResponse(j, 'search');
+      if (!c.ok) { failed++; log.push(`Named proposal "${e.name.slice(0, 50)}": ${c.error}`); continue; }
+      for (const h of j.data.oppHits) hits.set(h.id, h);
+    }
+    return { ...summarizeNamed(e, [...hits.values()], today), checkFailed: failed > 0 && hits.size === 0 };
+  });
+}
+
 const csvCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
 
 (async () => {
@@ -196,8 +211,11 @@ const csvCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
 
   console.log('Checking the watch list (foundations and State of Michigan)...');
   const watch = await watchList();
-  fs.writeFileSync(path.join(outDir, 'opportunities.html'), renderPage(records, { generatedAt: today, vetting, watch }));
-  fs.writeFileSync(path.join(outDir, 'artifact.html'), renderPage(records, { generatedAt: today, vetting, watch }, { fragment: true })); // for publishing as a private claude.ai page
+  console.log('Checking named proposals...');
+  const named = await namedWatch();
+  named.forEach((n) => console.log(`  named: ${n.state.padEnd(15)} ${n.name.slice(0, 70)}${n.current ? '  ' + n.current.number : n.last ? '  (last cycle ' + n.last.number + ')' : ''}`));
+  fs.writeFileSync(path.join(outDir, 'opportunities.html'), renderPage(records, { generatedAt: today, vetting, watch, named }));
+  fs.writeFileSync(path.join(outDir, 'artifact.html'), renderPage(records, { generatedAt: today, vetting, watch, named }, { fragment: true })); // for publishing as a private claude.ai page
   fs.writeFileSync(path.join(outDir, 'opportunities.json'), JSON.stringify(records, null, 2));
   const cols = [['State', (r) => r.state], ['Opportunity', (r) => r.title], ['Funder', (r) => r.funder], ['Directorate / institutes', (r) => r.directorate],
     ['Proposal deadline', (r) => r.deadline.sponsor], 

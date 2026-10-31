@@ -161,3 +161,28 @@ test('text size buttons are present', () => {
   const h = page([rec()]);
   assert.ok(h.includes('id="fsp"') && h.includes('id="fsm"'));
 });
+
+test('leadership summary: a button and a panel with copy and CSV actions, hidden until opened', () => {
+  const h = page([rec()]);
+  assert.ok(h.includes('id="leadbtn"') && h.includes('id="lead"') && /id="lead"[^>]*hidden/.test(h));
+  assert.ok(h.includes('id="leadcopy"') && h.includes('id="leadcsv"') && h.includes('Include Maybe / TBD'));
+});
+
+test('named proposals tab shows state, deadline, last cycle and related programs; watch list moved to its own tab; schedule sidebar present', () => {
+  const named = [
+    { name: 'MSRI-1 test', funder: 'NSF', state: 'Open now', current: { number: '24-598', title: 'Mid-scale', status: 'posted', openIso: '2024-08-20', closeIso: '2027-02-08', url: 'https://www.grants.gov/search-results-detail/1' }, last: null, related: [] },
+    { name: 'U24 test', state: 'Not posted yet', current: null, last: { number: 'PAR-23-237', title: 't', closeIso: '2026-01-25', url: 'https://www.grants.gov/search-results-detail/2' }, related: [{ number: 'PAR-27-103', title: 'R24 version', status: 'forecasted', openIso: '2026-05-12', url: 'https://www.grants.gov/search-results-detail/3' }] },
+  ];
+  const h = renderPage([rec()], { generatedAt: '2026-10-30', vetting: {}, named, watch: [{ name: 'A source', type: 'Foundation', url: 'https://example.org', note: '', status: 'Readable', title: '', matches: [], score: 0, highlights: [], changed: false }] });
+  const tab = (id) => h.slice(h.indexOf(`id="tab-${id}"`), h.indexOf('</section>\n', h.indexOf(`id="tab-${id}"`)));
+  assert.ok(/data-tab="named-proposals"/.test(h) && /data-tab="watch-list"/.test(h) && /id="sched"/.test(h));
+  assert.ok(tab('named-proposals').includes('Feb 8, 2027') && tab('named-proposals').includes('24-598'));
+  assert.ok(tab('named-proposals').includes('Not posted yet') && tab('named-proposals').includes('PAR-23-237') && tab('named-proposals').includes('Jan 25, 2026'));
+  assert.ok(tab('named-proposals').includes('Related program') && tab('named-proposals').includes('PAR-27-103'));
+  assert.ok(tab('watch-list').includes('A source') && !tab('opportunities').includes('A source'));
+  assert.ok(h.includes('id="reqform"'));
+});
+test('named proposal text from funders is escaped', () => {
+  const h = renderPage([], { generatedAt: 'x', vetting: {}, named: [{ name: '<img src=x onerror=1>', state: 'Not posted yet', current: null, last: null, related: [] }] });
+  assert.ok(!h.includes('<img src=x'));
+});

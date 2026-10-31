@@ -1,3 +1,5 @@
+const { fmtDate } = require('./named');
+
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
@@ -105,7 +107,7 @@ const CSS = (`
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--line:#2b3441;--accent:#7aa7f0;--on-accent:#10151c;--active:#58c488;--wait:#e0b050;--flag:#ff8a80;--chip:#243049;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--line:#2b3441;--accent:#7aa7f0;--on-accent:#10151c;--active:#58c488;--wait:#e0b050;--flag:#ff8a80;--chip:#243049;color-scheme:dark}
 html{font:17px/1.5 system-ui}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:1180px;margin:0 auto;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1440px;margin:0 auto;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1{font-size:22px;margin:8px 0 2px}.sub{color:var(--muted);margin-bottom:12px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 .bar input[type=search]{flex:1 1 240px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
@@ -129,7 +131,21 @@ ul{margin:4px 0;padding-left:18px}details{margin-top:10px}summary{cursor:pointer
 .vet select{padding:5px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .watchh{font-size:18px;margin:28px 0 4px}.watchitem h2{font-size:16px}.card[data-review=strong]{border-left:6px solid var(--active)}.card[data-review=match]{border-left:4px solid var(--active)}.card[data-review=maybe]{border-left:4px solid var(--wait)}.card[data-review=no]{opacity:.55}.amts{margin:4px 0;padding-left:20px}.amts li{margin:2px 0}.amount{margin-bottom:2px}.fsz{display:inline-flex;gap:4px;align-items:center}
 #copybox{width:100%;margin:0 0 12px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:12px/1.4 ui-monospace,Menlo,monospace}
-@media print{.bar,.vet{display:none}.card{break-inside:avoid}}
+#lead h2{font-size:22px}.tablewrap{overflow-x:auto}.tablewrap table{border-collapse:collapse;width:100%;min-width:620px}.tablewrap th,.tablewrap td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid var(--line)}.tablewrap th{font-size:13px;color:var(--muted)}#leadbox{width:100%;margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lead h2{font-size:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);margin:12px 0}
+.tab{padding:8px 14px;border:1px solid transparent;border-bottom:none;border-radius:8px 8px 0 0;background:none;color:var(--muted);cursor:pointer;font:inherit}
+.tab[aria-selected=true]{color:var(--ink);background:var(--card);border-color:var(--line);font-weight:600;margin-bottom:-1px}
+.cnt{display:inline-block;background:var(--chip);border-radius:999px;padding:0 8px;margin-left:4px;font-size:13px;color:var(--ink)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+#sched{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+#sched summary{font-weight:600;color:var(--ink)}
+.sched{list-style:none;padding:0;margin:8px 0}.sched li{margin:0 0 12px;padding-left:10px;border-left:3px solid var(--line)}.sched li.soon{border-left-color:var(--flag)}
+.sdate{font-weight:700}.soon .sdate{color:var(--flag)}.sched a{display:block;color:var(--ink);word-break:normal;overflow-wrap:break-word}
+#reqlist{list-style:none;padding:0}#reqlist li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:6px 0}
+#reqform{display:flex;flex-wrap:wrap;gap:8px}#reqname{flex:1 1 280px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}#sched{position:static;max-height:none;order:-1}}
+@media print{.bar,.vet,.tabs,#sched{display:none}.card{break-inside:avoid}}
 `).replace(/font-size:(\d+)px/g, (_, n) => `font-size:${(n / 15).toFixed(3)}rem`);
 
 const EXPORT_DOWNLOAD = `
@@ -145,6 +161,9 @@ const EXPORT_COPY = `
     function show(){var t=document.getElementById('copybox');t.hidden=false;t.value=text;t.focus();t.select();exportBtn.textContent='Select and copy the text below'}
     try{navigator.clipboard.writeText(text).then(function(){exportBtn.textContent='Copied to clipboard'},show)}catch(e){show()}
   });`;
+
+const DL_FILE = `var blob=new Blob([csv],{type:'text/csv'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click()`;
+const DL_SHOW = `var box=document.getElementById('leadbox');box.hidden=false;box.value=csv;b.textContent='Copy the text below into a .csv file'`;
 
 const JS = `
 (function(){
@@ -175,6 +194,7 @@ const JS = `
       c.hidden=!ok;
     });
     document.getElementById('shown').textContent=cards.filter(function(c){return !c.hidden}).length;
+    renderSched();
   }
   cards.forEach(function(c){
     var sel=c.querySelector('.status'),n=c.querySelector('.notes');
@@ -191,6 +211,7 @@ const JS = `
     Promise.all([claude.use('db'),claude.use('user')]).then(function(r){
       var db=r[0],user=r[1];if(!db)return;
       shared=db.collection('reviews');
+      startRequests(db);
       var ready=Promise.resolve();
       if(user){
         ready=Promise.resolve(user.id()).then(function(id){me=id||''});
@@ -219,6 +240,121 @@ const JS = `
   });
   document.getElementById('q').addEventListener('input',function(e){filter.text=e.target.value.toLowerCase();apply()});
 __EXPORT__
+  var recs={};try{JSON.parse(document.getElementById('data').textContent).forEach(function(r){recs[r.id]=r})}catch(e){}
+  var RANK={strong:0,match:1,maybe:2},LABEL={strong:'Strong match',match:'Match',maybe:'Maybe / TBD'};
+  var leadEl=document.getElementById('lead');
+  function flagged(withMaybe){
+    var list=[];
+    Object.keys(vet).forEach(function(id){
+      var v=norm(vet[id]),r=recs[id];
+      if(!r||RANK[v.status]===undefined||(v.status==='maybe'&&!withMaybe))return;
+      list.push({r:r,v:v});
+    });
+    list.sort(function(a,b){
+      if(RANK[a.v.status]!==RANK[b.v.status])return RANK[a.v.status]-RANK[b.v.status];
+      var x=a.r.deadline.sponsorIso||'9999',y=b.r.deadline.sponsorIso||'9999';return x<y?-1:x>y?1:0;
+    });
+    return list;
+  }
+  function row(f){
+    var r=f.r,v=f.v;
+    return [LABEL[v.status],r.title,r.funder,r.state,r.deadline.sponsor,r.money.amount,r.money.awards,r.money.period,(r.whyFit.terms||[]).join('; '),r.summary,v.notes,v.by?(names[v.by]||'A teammate'):'',r.programUrl||r.url||''];
+  }
+  var HEAD=['Staff rating','Opportunity','Funder','Status','Proposal deadline','Funding','Awards','Period','Why it fits ICPSR','Summary','Staff notes','Reviewed by','Link'];
+  function csvCell(t){t=String(t==null?'':t);if(/^[=+\\-@\\t\\r]/.test(t))t="'"+t;return '"'+t.replace(/"/g,'""')+'"'}
+  function toCsv(list){return '﻿'+[HEAD].concat(list.map(row)).map(function(r){return r.map(csvCell).join(',')}).join('\\r\\n')}
+  function toText(list){
+    var nl=String.fromCharCode(10);
+    var out=['ICPSR funding opportunities flagged by staff ('+list.length+')',''];
+    list.forEach(function(f,i){var r=f.r;
+      out.push((i+1)+'. '+r.title+' ['+LABEL[f.v.status]+']');
+      out.push('   Funder: '+r.funder+' | Proposal deadline: '+r.deadline.sponsor+' | Funding: '+r.money.amount);
+      if(r.summary)out.push('   '+r.summary);
+      if(f.v.notes)out.push('   Staff note: '+f.v.notes);
+      out.push('');
+    });
+    return out.join(nl);
+  }
+  function esc2(t){var d=document.createElement('div');d.textContent=t==null?'':t;return d.innerHTML}
+  function renderLead(){
+    var withMaybe=document.getElementById('leadmaybe').checked,list=flagged(withMaybe);
+    var strong=list.filter(function(f){return f.v.status==='strong'}).length,match=list.filter(function(f){return f.v.status==='match'}).length;
+    var dated=list.filter(function(f){return f.r.deadline.sponsorIso}).map(function(f){return f.r.deadline.sponsorIso}).sort()[0];
+    var soon=dated?list.filter(function(f){return f.r.deadline.sponsorIso===dated})[0].r:null;
+    document.getElementById('leadsum').textContent=list.length?list.length+' opportunities flagged by staff: '+strong+' strong match, '+match+' match'+(withMaybe?', '+(list.length-strong-match)+' maybe':'')+'.'+(soon?' Next proposal deadline: '+soon.deadline.sponsor+' ('+soon.title+').':''):'Nothing is flagged yet. Mark cards as Strong match or Match and they appear here.';
+    document.getElementById('leadrows').innerHTML=list.map(function(f){var r=f.r;
+      var href=/^https?:\\/\\//.test(r.programUrl||r.url||'')?(r.programUrl||r.url):'';
+      return '<tr><td><b>'+esc2(LABEL[f.v.status])+'</b></td><td>'+(href?'<a href="'+esc2(href).replace(/"/g,'&quot;')+'" target="_blank" rel="noopener noreferrer">'+esc2(r.title)+'</a>':esc2(r.title))+'<div class="k">'+esc2(r.funder)+'</div></td><td>'+esc2(r.deadline.sponsor)+'</td><td>'+esc2(r.money.amount)+'</td><td>'+esc2(f.v.notes)+'</td></tr>';
+    }).join('');
+    leadEl.dataset.count=list.length;
+    return list;
+  }
+  document.getElementById('leadbtn').addEventListener('click',function(){leadEl.hidden=!leadEl.hidden;if(!leadEl.hidden){renderLead();leadEl.scrollIntoView&&leadEl.scrollIntoView({block:'start'})}});
+  document.getElementById('leadmaybe').addEventListener('change',renderLead);
+  document.getElementById('leadcopy').addEventListener('click',function(){
+    var text=toText(renderLead()),box=document.getElementById('leadbox');
+    box.hidden=false;box.value=text;box.select();
+    try{navigator.clipboard.writeText(text).then(function(){document.getElementById('leadcopy').textContent='Copied'},function(){})}catch(e){}
+  });
+  document.getElementById('leadcsv').addEventListener('click',function(){
+    var csv=toCsv(renderLead()),name='icpsr-flagged-opportunities.csv',b=document.getElementById('leadcsv');
+    function fallback(){__DLFB__}
+    if(window.claude&&claude.use){claude.use('downloads').then(function(d){if(!d){fallback();return}d.save({filename:name,data:csv}).then(function(){b.textContent='Saved'},function(e){if(e&&e.code==='declined')return;var box=document.getElementById('leadbox');box.hidden=false;box.value=csv;b.textContent='Copy the text below into a .csv file'})},fallback)}else fallback();
+  });
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+  var named=[];try{named=JSON.parse(document.getElementById('named').textContent||'[]')}catch(e){}
+  function daysLeft(iso){var t=new Date();t.setHours(0,0,0,0);return Math.round((Date.parse(iso+'T00:00:00')-t.getTime())/864e5)}
+  function fmt(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}
+  function renderSched(){
+    var body=document.getElementById('schedbody'),items=[],undated=[];
+    flagged(false).forEach(function(f){var r=f.r,iso=r.deadline.sponsorIso,it={title:r.title,rating:LABEL[f.v.status],iso:iso,go:r.id,tab:'opportunities'};
+      if(iso&&daysLeft(iso)>=0)items.push(it);else if(!iso)undated.push(it)});
+    named.forEach(function(n){var c=n.current;if(!c)return;
+      if(c.status==='posted'&&c.closeIso&&daysLeft(c.closeIso)>=0)items.push({title:n.name,rating:'Watched',iso:c.closeIso,tab:'named-proposals'});
+      else if(c.status==='forecasted')undated.push({title:n.name,rating:'Watched, forecast'+(c.openIso?' '+fmt(c.openIso):''),tab:'named-proposals'})});
+    items.sort(function(a,b){return a.iso<b.iso?-1:a.iso>b.iso?1:0});
+    body.textContent='';
+    function add(ul,it,dateText,soon){var li=el('li',soon?'soon':'');if(dateText)li.appendChild(el('div','sdate',dateText));
+      var a=el('a','',it.title);a.href='#';a.dataset.tab=it.tab;if(it.go)a.dataset.go=it.go;li.appendChild(a);li.appendChild(el('span','chip',it.rating));ul.appendChild(li)}
+    if(!items.length&&!undated.length){body.appendChild(el('p','k','Mark cards as Strong match or Match and their proposal deadlines appear here, soonest first. Named proposals with a posted deadline appear too.'));return}
+    if(items.length){var ul=el('ul','sched');items.forEach(function(it){var d=daysLeft(it.iso);add(ul,it,fmt(it.iso)+' · '+(d===0?'today':d===1?'tomorrow':'in '+d+' days'),d<=14)});body.appendChild(ul)}
+    if(undated.length){body.appendChild(el('h3','','No deadline yet'));var u2=el('ul','sched');undated.forEach(function(it){add(u2,it,'',false)});body.appendChild(u2)}
+  }
+  function showTab(name,fromHash){
+    var ok=false;[].slice.call(document.querySelectorAll('.tab')).forEach(function(t){if(t.dataset.tab===name)ok=true});
+    if(!ok)name='opportunities';
+    [].slice.call(document.querySelectorAll('.tab')).forEach(function(t){t.setAttribute('aria-selected',t.dataset.tab===name?'true':'false')});
+    [].slice.call(document.querySelectorAll('.tabpanel')).forEach(function(p){p.hidden=p.id!=='tab-'+name});
+    if(!fromHash){try{location.hash='#'+name}catch(e){}}
+  }
+  function reveal(id){
+    showTab('opportunities');
+    var c=cards.filter(function(x){return x.dataset.id===id})[0];if(!c)return;
+    if(c.hidden){filter.state='all';filter.review='all';filter.text='';document.getElementById('q').value='';apply()}
+    c.scrollIntoView&&c.scrollIntoView({block:'start'});
+  }
+  [].slice.call(document.querySelectorAll('.tab')).forEach(function(t){t.addEventListener('click',function(){showTab(t.dataset.tab)})});
+  document.getElementById('schedbody').addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-tab]');if(!a)return;e.preventDefault();
+    if(a.dataset.go)reveal(a.dataset.go);else showTab(a.dataset.tab);
+  });
+  window.addEventListener('hashchange',function(){showTab(String(location.hash||'').slice(1),true)});
+  showTab(String(location.hash||'').slice(1)||'opportunities',true);
+  try{if(window.matchMedia&&matchMedia('(max-width:900px)').matches)document.querySelector('#sched details').open=false}catch(e){}
+  function startRequests(db){
+    var col=db.collection('named-requests'),box=document.getElementById('reqbox'),list=document.getElementById('reqlist'),form=document.getElementById('reqform'),inp=document.getElementById('reqname');
+    box.hidden=false;inp.disabled=!canWrite;
+    col.orderBy('at','desc').limit(100).onSnapshot(function(snap){
+      list.textContent='';
+      if(!snap.docs.length){list.appendChild(el('li','k','No requests yet.'))}
+      snap.docs.forEach(function(d){var x=d.data()||{},li=el('li','',String(x.name||''));
+        li.appendChild(el('span','k','requested '+(x.at?new Date(x.at).toLocaleDateString():'')+(x.by&&names[x.by]?' by '+names[x.by]:'')));
+        if(canWrite){var b=el('button','pill','Remove');b.type='button';b.addEventListener('click',function(){col.doc(d.id).delete().catch(function(){})});li.appendChild(b)}
+        list.appendChild(li)});
+    },function(){});
+    form.addEventListener('submit',function(e){e.preventDefault();var t=inp.value.trim();if(!t||!canWrite)return;
+      col.add({name:t.slice(0,300),by:me,at:new Date().toISOString()}).then(function(){inp.value=''},function(){})});
+  }
   var fs=17;try{fs=Number(localStorage.getItem('icpsr-opps-fs'))||17}catch(e){}
   function setFs(n){fs=Math.max(13,Math.min(24,n));document.documentElement.style.fontSize=fs+'px';try{localStorage.setItem('icpsr-opps-fs',fs)}catch(e){}}
   setFs(fs);
@@ -226,7 +362,7 @@ __EXPORT__
   document.getElementById('fsp').addEventListener('click',function(){setFs(fs+1)});
   var firstCard=cards[0];
   var holder=firstCard?firstCard.parentNode:null;
-  var watchHead=document.querySelector('.watchh');
+  var watchHead=null;
   document.getElementById('sort').addEventListener('change',function(e){
     var k=e.target.value;
     var arr=cards.slice();
@@ -261,6 +397,40 @@ function cleanRecord(r) {
   };
 }
 
+function namedMain(n) {
+  const c = n.current;
+  if (n.checkFailed) return '<p class="flag">Grants.gov could not be reached on the last check, so this status may be out of date.</p>';
+  if (!c) return '<p class="summary">Not posted yet. The tool checks Grants.gov every Monday and this card will update when it appears.</p>';
+  const when = c.status === 'posted'
+    ? `<div class="fact"><span class="k">Proposal deadline</span><div class="deadline">${esc(fmtDate(c.closeIso) || 'No deadline posted')}</div></div>`
+    : `<div class="fact"><span class="k">Forecast: estimated posting</span><div class="deadline">${esc(fmtDate(c.openIso) || 'No date given')}</div></div>`;
+  return `<div class="keyfacts">${when}<div class="fact"><span class="k">Announcement</span><div>${link(c.url, `${c.number} · ${c.title}`)}</div></div></div>`;
+}
+
+function renderNamedItem(n) {
+  const cls = n.state === 'Open now' ? 'b-active' : 'b-wait';
+  const close = n.current && n.current.status === 'posted' ? n.current.closeIso || '' : '';
+  const last = n.last ? `<div class="k">Last cycle: ${link(n.last.url, n.last.number || n.last.title)} · closed ${esc(fmtDate(n.last.closeIso) || 'date not listed')}</div>` : '';
+  const related = (n.related || []).length
+    ? `<div class="reasons">Related program, not the one you named: ${n.related.map((r) => `${link(r.url, `${r.number} ${r.title}`)} (${esc(r.status)}${r.openIso ? ', ' + esc(fmtDate(r.openIso)) : ''})`).join('; ')}</div>` : '';
+  return `<article class="card namedcard" data-close="${esc(close)}">
+  <header><span class="badge ${cls}">${esc(n.state)}</span><h2>${esc(n.name)}</h2>${n.funder ? `<div class="funder">${esc(n.funder)}</div>` : ''}</header>
+  ${namedMain(n)}${last}${related}${n.notes ? `<p class="muted">${esc(n.notes)}</p>` : ''}
+</article>`;
+}
+
+function renderNamed(items) {
+  return `<h2 class="watchh">Named proposals we are waiting for</h2>
+<p class="muted">Programs we know by name. Every Monday the tool looks each one up on Grants.gov, including forecasts, and shows whether it is open, forecast or not yet posted. To add one, send a request below, or ask the page owner to add it to the tracked list.</p>
+${items.length ? items.map(renderNamedItem).join('\n') : '<p class="muted">No programs are tracked yet.</p>'}
+<section id="reqbox" class="card" hidden>
+  <h3>Request a program to watch</h3>
+  <form id="reqform"><input id="reqname" type="text" maxlength="300" placeholder="Full program name, as written by the funder" aria-label="Program name"> <button class="pill" type="submit">Request to watch</button></form>
+  <p class="k">Requests are shared with everyone on this page. The page owner adds them to the tracked list, and the tool then checks them every Monday.</p>
+  <ul id="reqlist"></ul>
+</section>`;
+}
+
 function renderWatchItem(w) {
   const statusClass = w.status === 'Readable' ? 'b-active' : 'b-wait';
   return `<article class="card watchitem">
@@ -288,7 +458,7 @@ function renderPage(rawRecords, meta, opts = {}) {
   const active = records.filter((r) => r.state === 'Active').length;
   const awaiting = records.filter((r) => r.state !== 'Active').length;
   const fragment = opts.fragment === true;
-  const script = JS.replace('__EXPORT__', fragment ? EXPORT_COPY : EXPORT_DOWNLOAD);
+  const script = JS.replace('__EXPORT__', fragment ? EXPORT_COPY : EXPORT_DOWNLOAD).replace('__DLFB__', fragment ? DL_SHOW : DL_FILE);
   const head = fragment
     ? `<title>ICPSR Funding Opportunities</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -297,11 +467,22 @@ function renderPage(rawRecords, meta, opts = {}) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ICPSR Funding Opportunities</title><style>${CSS}</style></head>
 <body>`;
+  const named = meta.named || [];
+  const watch = (meta.watch || []).map((w) => ({ ...w, url: safeUrl(w.url) }));
   return `${head}<div class="wrap">
 <h1>ICPSR funding opportunities</h1>
-<div class="sub">${records.length} opportunities: ${active} Active · ${awaiting} Awaiting posting · generated ${esc(meta.generatedAt)}. <span id="shown">${records.length}</span> shown.</div>
+<div class="sub">${records.length} opportunities: ${active} Active · ${awaiting} Awaiting posting · generated ${esc(meta.generatedAt)}.</div>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" data-tab="opportunities" aria-selected="true">Opportunities <span class="cnt">${records.length}</span></button>
+  <button class="tab" role="tab" data-tab="named-proposals" aria-selected="false">Named proposals <span class="cnt">${named.length}</span></button>
+  <button class="tab" role="tab" data-tab="watch-list" aria-selected="false">Watch list <span class="cnt">${watch.length}</span></button>
+</nav>
+<div id="sharestate" class="k" role="status"></div>
+<div class="layout"><main>
+<section id="tab-opportunities" class="tabpanel" role="tabpanel">
 <div class="bar">
   <input id="q" type="search" placeholder="Search title, funder, keywords" aria-label="Search">
+  <span class="k"><span id="shown">${records.length}</span> shown</span>
   <button class="pill" data-filter="state:all" aria-pressed="true">All</button>
   <button class="pill" data-filter="state:Active" aria-pressed="false">Active</button>
   <button class="pill" data-filter="state:Awaiting posting" aria-pressed="false">Awaiting posting</button>
@@ -310,13 +491,31 @@ function renderPage(rawRecords, meta, opts = {}) {
   ${REVIEW.map(([k, l]) => `<button class="pill" data-filter="review:${k}" aria-pressed="false">${l}</button>`).join('\n  ')}
   <label class="sortl">Sort <select id="sort"><option value="score">Relevance</option><option value="deadline">Proposal deadline (soonest first)</option><option value="amount">Funding amount (largest first)</option></select></label>
   <span class="fsz"><button class="pill" id="fsm" aria-label="Smaller text">A&minus;</button><button class="pill" id="fsp" aria-label="Larger text">A+</button></span>
+  <button class="pill" id="leadbtn">Leadership summary</button>
   <button class="pill" id="export">${fragment ? 'Copy staff review (JSON)' : 'Export staff review (JSON)'}</button>
 </div>
-<div id="sharestate" class="k" role="status"></div>
+<section id="lead" class="card lead" hidden aria-label="Leadership summary">
+  <h2>Leadership summary</h2>
+  <p id="leadsum"></p>
+  <div class="bar"><label><input type="checkbox" id="leadmaybe"> Include Maybe / TBD</label>
+    <button class="pill" id="leadcopy">Copy as text</button><button class="pill" id="leadcsv">Save as spreadsheet (CSV)</button></div>
+  <div class="tablewrap"><table><thead><tr><th>Rating</th><th>Opportunity</th><th>Proposal deadline</th><th>Funding</th><th>Staff notes</th></tr></thead><tbody id="leadrows"></tbody></table></div>
+  <textarea id="leadbox" rows="8" hidden aria-label="Summary text"></textarea>
+</section>
 <textarea id="copybox" rows="8" hidden aria-label="Staff review JSON"></textarea>
 ${records.map(renderCard).join('\n')}
-${renderWatch((meta.watch || []).map((w) => ({ ...w, url: safeUrl(w.url) })))}
+</section>
+<section id="tab-named-proposals" class="tabpanel" role="tabpanel" hidden>
+${renderNamed(named)}
+</section>
+<section id="tab-watch-list" class="tabpanel" role="tabpanel" hidden>
+${renderWatch(watch)}
+</section>
+</main>
+<aside id="sched" aria-label="Deadline schedule"><details open><summary>Deadline schedule</summary><div id="schedbody"></div></details></aside>
 </div>
+</div>
+<script id="named" type="application/json">${jsonForScript(named)}</script>
 <script id="data" type="application/json">${jsonForScript(records)}</script>
 <script id="vetting" type="application/json">${jsonForScript(meta.vetting || {})}</script>
 <script>${script}</script>${fragment ? '' : '\n</body></html>'}`;
