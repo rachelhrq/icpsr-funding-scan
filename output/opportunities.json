@@ -412,78 +412,6 @@
     ]
   },
   {
-    "id": "grants.gov:359279",
-    "number": "RFA-HG-27-011",
-    "title": "GREGoRi Data Coordination and Outreach Center (U01, Clinical Trials Not Allowed)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/359279",
-    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/353192",
-    "directorate": "NHGRI, ICOs",
-    "fieldsNote": "Typical fields — NHGRI: genomics, bioinformatics. Probably needs a partner PI from these fields.",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Oct 30, 2026",
-      "sponsorIso": "2026-10-30",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Oct 26, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Oct 29, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Up to $1,250,000 per award",
-      "amountValue": 1250000,
-      "awards": "1 award",
-      "period": "up to 5 years",
-      "tiers": "NHGRI intends to commit a total of $2 million in FY 2027 to fund 1 award. Budget: Application budgets are limited to $1.25 million in direct costs per project year, and must reflect the actual needs of the proposed project. Project period: The maximum project period is 5 years."
-    },
-    "summary": "The Genomics Research to Elucidate the Genetics of Rare Diseases:innovation (GREGoRi) initiative seeks to accelerate a paradigm shift in rare disease diagnosis by reimagining the tools, molecular technologies and analytical approaches used to identify the causal gene(s) and/or variant(s) underlying rare genetic disorders.",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "metadata"
-      ],
-      "projects": [
-        {
-          "project": "ICPSR general repository services",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 8,
-    "officer": {
-      "name": "National Human Genome Research Institute (NHGRI)",
-      "email": "nhgri-gregor@mail.nih.gov",
-      "phone": null
-    },
-    "contacts": [
-      {
-        "name": "National Human Genome Research Institute (NHGRI)",
-        "email": "nhgri-gregor@mail.nih.gov"
-      }
-    ],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/359279",
-      "https://www.grants.gov/grantsws/rest/opportunity/att/download/353192"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": []
-  },
-  {
     "id": "grants.gov:359169",
     "number": "RFA-RM-27-016",
     "title": "Cellular Senescence Network (SenNet): Discovery, Validation Centers (UM1 Clinical Trials Not Allowed)",
@@ -1835,7 +1763,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Wed, Nov 4, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Up to $1,000,000 per award",
@@ -1866,109 +1796,10 @@
     "sources": [
       "https://www.grants.gov/search-results-detail/360200"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": []
-  },
-  {
-    "id": "grants.gov:353413",
-    "number": "24-564",
-    "title": "IUSE / Professional Formation of Engineers: Revolutionizing Engineering Departments (IUSE/PFE: RED)",
-    "funder": "U.S. National Science Foundation",
-    "url": "https://www.grants.gov/search-results-detail/353413",
-    "programUrl": "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf24-564/solicitation",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Tue, Apr 13, 2027",
-      "sponsorIso": "2027-04-13",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Wed, Apr 7, 2027"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Mon, Apr 12, 2027"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $2,000,000 per award",
-      "amountValue": 2000000,
-      "awards": "19 awards",
-      "period": "Not stated",
-      "tiers": "Estimated program budget and number of awards are subject to the availability of funds."
-    },
-    "summary": ": Revolutionizing Engineering Departments (hereinafter referred to as RED) is designed to build upon previous efforts in engineering education research.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": ":",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "education research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "U.S. National Science Foundation",
-      "email": "grantsgovsupport@nsf.gov",
-      "phone": "703-292-4203"
-    },
-    "contacts": [],
-    "grantees": [
-      {
-        "awardee": "University of South Alabama",
-        "pi": "John Cleary",
-        "year": 2026,
-        "title": "Planning: IUSE/PFE: RED Planning: Strengthening…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624460"
-      },
-      {
-        "awardee": "OHIO STATE UNIVERSITY, THE",
-        "pi": "Allison MacKay",
-        "year": 2026,
-        "title": "IUSE/PFE: RED Innovation: Engineering in Action: A Systems…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2550816"
-      },
-      {
-        "awardee": "Cornell University",
-        "pi": "Susan Daniel",
-        "year": 2025,
-        "title": "IUSE/PFE: RED Innovation: Integrating a Living Laboratory…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449849"
-      },
-      {
-        "awardee": "Louisiana Tech University",
-        "pi": "Collin Wick",
-        "year": 2025,
-        "title": "IUSE/PFE:RED Planning: Multi-Department Culture Change…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449850"
-      },
-      {
-        "awardee": "Bucknell University",
-        "pi": "Richard Cheville",
-        "year": 2020,
-        "title": "IUSE/PFE: RED Innovation: Enabling Convergence in…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2022271"
-      }
-    ],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/353413",
-      "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf24-564/solicitation",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624460",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2550816",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449849",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449850",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2022271"
-    ],
-    "warnings": [],
-    "notes": [
-      "Program page funding: $7,000,000 to $8,000,000"
-    ]
   },
   {
     "id": "grants.gov:358967",
@@ -2926,18 +2757,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Virginia Polytechnic Institute and State University",
-        "pi": "Qin Zhu",
-        "year": 2025,
-        "title": "EAGER: Securing AI Research: Developing and Validating a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
-      },
-      {
         "awardee": "Purdue University",
         "pi": "James Davis",
         "year": 2025,
         "title": "Collaborative Research: Planning: CROSS: Building a…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
+      },
+      {
+        "awardee": "Virginia Polytechnic Institute and State University",
+        "pi": "Qin Zhu",
+        "year": 2025,
+        "title": "EAGER: Securing AI Research: Developing and Validating a…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
       },
       {
         "awardee": "Michigan Technological University",
@@ -2952,8 +2783,8 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
     "warnings": [
@@ -3262,25 +3093,25 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
-        "awardee": "University of Nebraska-Lincoln",
-        "pi": "Brigitte Tenhumberg",
+        "awardee": "Western Kentucky University",
+        "pi": "Zachary Suriano",
         "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Fueling the…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535346"
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Experiential…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958"
       },
       {
-        "awardee": "University of South Carolina at Columbia",
-        "pi": "Lingyu Yu",
+        "awardee": "Mississippi State University",
+        "pi": "Mohsen Azimi",
         "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Empowering STEM…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+        "title": "EPSCoR Graduate Fellowship Program (EGFP)…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453"
       },
       {
-        "awardee": "Louisiana Tech University",
-        "pi": "Collin Wick",
+        "awardee": "University of Arkansas",
+        "pi": "Christopher Nelson",
         "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Research…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Site in…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
       }
     ],
     "seriesNote": "",
@@ -3289,9 +3120,9 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535346",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
     ],
     "warnings": [
       "No deadline posted"
@@ -3299,82 +3130,6 @@
     "notes": [
       "Program page funding: $16,000,000 to $18,000,000"
     ]
-  },
-  {
-    "id": "grants.gov:350469",
-    "number": "PD-23-277Y",
-    "title": "Research Infrastructure in the Social and Behavioral Sciences",
-    "funder": "U.S. National Science Foundation",
-    "url": "https://www.grants.gov/search-results-detail/350469",
-    "programUrl": "https://www.nsf.gov/funding/opportunities/risbs-research-infrastructure-social-behavioral-sciences",
-    "directorate": "SBE",
-    "fieldsNote": "Typical fields — SBE: sociology, political science, economics, psychology, anthropology, demography, science of science. Direct fit for ICPSR’s social-science field.",
-    "state": "Awaiting posting",
-    "stateReasons": [
-      "No deadline posted",
-      "Program page: waiting for a new publication",
-      "Program page: no upcoming due dates"
-    ],
-    "deadline": {
-      "sponsor": "No deadline posted",
-      "sponsorIso": null,
-      "loi": null,
-      "firstInternal": null,
-      "limited": null,
-      "warnings": [
-        "No deadline posted"
-      ]
-    },
-    "money": {
-      "amount": "Up to $2,000,000 per award",
-      "amountValue": 2000000,
-      "awards": "5 awards",
-      "period": "Not stated",
-      "tiers": "$400,000 to $2,000,000 per award"
-    },
-    "summary": "The Research Infrastructure in the Social and Behavioral Sciences Program (RISBS) supports projects that create computational tools and data to facilitate basic research in the social and behavioral sciences that can lead to improved health, prosperity and security. Projects should be aimed at creating computational tools and data to enable research by social scientists.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "social and behavioral science"
-      ],
-      "projects": [
-        {
-          "project": "NIA SBE Consortium Coordinating Center, U24AG076462",
-          "contact": "(staff to fill in)"
-        },
-        {
-          "project": "CFData",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 5,
-    "officer": {
-      "name": "Program Director",
-      "email": "jwhitmey@nsf.gov",
-      "phone": null
-    },
-    "contacts": [
-      {
-        "name": "Program Director",
-        "title": null,
-        "phone": null,
-        "email": "jwhitmey@nsf.gov"
-      }
-    ],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/350469",
-      "https://www.nsf.gov/funding/opportunities/risbs-research-infrastructure-social-behavioral-sciences"
-    ],
-    "warnings": [
-      "No deadline posted"
-    ],
-    "notes": []
   },
   {
     "id": "grants.gov:350230",
@@ -3477,6 +3232,82 @@
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO"
     ]
+  },
+  {
+    "id": "grants.gov:350469",
+    "number": "PD-23-277Y",
+    "title": "Research Infrastructure in the Social and Behavioral Sciences",
+    "funder": "U.S. National Science Foundation",
+    "url": "https://www.grants.gov/search-results-detail/350469",
+    "programUrl": "https://www.nsf.gov/funding/opportunities/risbs-research-infrastructure-social-behavioral-sciences",
+    "directorate": "SBE",
+    "fieldsNote": "Typical fields — SBE: sociology, political science, economics, psychology, anthropology, demography, science of science. Direct fit for ICPSR’s social-science field.",
+    "state": "Awaiting posting",
+    "stateReasons": [
+      "No deadline posted",
+      "Program page: waiting for a new publication",
+      "Program page: no upcoming due dates"
+    ],
+    "deadline": {
+      "sponsor": "No deadline posted",
+      "sponsorIso": null,
+      "loi": null,
+      "firstInternal": null,
+      "limited": null,
+      "warnings": [
+        "No deadline posted"
+      ]
+    },
+    "money": {
+      "amount": "Up to $2,000,000 per award",
+      "amountValue": 2000000,
+      "awards": "5 awards",
+      "period": "Not stated",
+      "tiers": "$400,000 to $2,000,000 per award"
+    },
+    "summary": "The Research Infrastructure in the Social and Behavioral Sciences Program (RISBS) supports projects that create computational tools and data to facilitate basic research in the social and behavioral sciences that can lead to improved health, prosperity and security. Projects should be aimed at creating computational tools and data to enable research by social scientists.",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "social and behavioral science"
+      ],
+      "projects": [
+        {
+          "project": "NIA SBE Consortium Coordinating Center, U24AG076462",
+          "contact": "(staff to fill in)"
+        },
+        {
+          "project": "CFData",
+          "contact": "(staff to fill in)"
+        }
+      ]
+    },
+    "score": 5,
+    "officer": {
+      "name": "Program Director",
+      "email": "jwhitmey@nsf.gov",
+      "phone": null
+    },
+    "contacts": [
+      {
+        "name": "Program Director",
+        "title": null,
+        "phone": null,
+        "email": "jwhitmey@nsf.gov"
+      }
+    ],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/350469",
+      "https://www.nsf.gov/funding/opportunities/risbs-research-infrastructure-social-behavioral-sciences"
+    ],
+    "warnings": [
+      "No deadline posted"
+    ],
+    "notes": []
   },
   {
     "id": "grants.gov:361008",
@@ -3644,11 +3475,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "University of California-Santa Barbara",
-        "pi": "Kathy Baylis",
+        "awardee": "Arizona State University",
+        "pi": "Richard Rushforth",
         "year": 2026,
-        "title": "Collaborative Research: GCR: A new scientific framework for…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+        "title": "GCR: Understanding and Interrupting Cascading Heat Failures…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617920"
       }
     ],
     "seriesNote": "",
@@ -3659,7 +3490,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617920"
     ],
     "warnings": [
       "No deadline posted"
