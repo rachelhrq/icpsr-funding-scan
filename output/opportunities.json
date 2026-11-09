@@ -493,20 +493,18 @@
     "state": "Active",
     "stateReasons": [],
     "deadline": {
-      "sponsor": "Wed, Nov 4, 2026",
-      "sponsorIso": "2026-11-04",
+      "sponsor": "Wed, Nov 3, 2027",
+      "sponsorIso": "2027-11-03",
       "loi": null,
       "firstInternal": {
         "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Thu, Oct 29, 2026"
+        "date": "Thu, Oct 28, 2027"
       },
       "limited": {
         "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Tue, Nov 3, 2026"
+        "date": "Tue, Nov 2, 2027"
       },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
+      "warnings": []
     },
     "money": {
       "amount": "Total program funding: $60,000,000 to $100,000,000",
@@ -580,9 +578,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2422917",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2125362"
     ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
+    "warnings": [],
     "notes": [
       "Award ceiling: Not stated, see NOFO",
       "Program page funding: $60,000,000 to $100,000,000"
@@ -918,7 +914,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Mon, Nov 9, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Application budgets are not limited but need to reflect the actual needs of the proposed project.",
@@ -960,7 +958,9 @@
       "https://www.grants.gov/search-results-detail/359740",
       "https://www.grants.gov/grantsws/rest/opportunity/att/download/354912"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO"
     ]
@@ -988,7 +988,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Wed, Nov 11, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Not stated, see announcement",
@@ -1020,7 +1022,9 @@
       "https://www.grants.gov/search-results-detail/360004",
       "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={C92A28D2-9E30-4149-24B7-8A40ED4F564B}&path=&method=init"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO"
@@ -1038,20 +1042,18 @@
     "state": "Active",
     "stateReasons": [],
     "deadline": {
-      "sponsor": "Wed, Nov 4, 2026",
-      "sponsorIso": "2026-11-04",
+      "sponsor": "Wed, Nov 3, 2027",
+      "sponsorIso": "2027-11-03",
       "loi": null,
       "firstInternal": {
         "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Thu, Oct 29, 2026"
+        "date": "Thu, Oct 28, 2027"
       },
       "limited": {
         "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Tue, Nov 3, 2026"
+        "date": "Tue, Nov 2, 2027"
       },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
+      "warnings": []
     },
     "money": {
       "amount": "Total program funding: $40,000,000 to $100,000,000",
@@ -1088,9 +1090,7 @@
       "https://www.grants.gov/search-results-detail/363481",
       "https://www.nsf.gov/funding/opportunities/us-national-science-foundation-state-regional-artificial/nsf26-513/solicitation"
     ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
+    "warnings": [],
     "notes": [
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
@@ -1528,11 +1528,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
       },
       {
-        "awardee": "University of North Dakota Main Campus",
-        "pi": "Van Doze",
+        "awardee": "Mayville State University",
+        "pi": "Khwaja Hossain",
         "year": 2025,
         "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438110"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
       }
     ],
     "seriesNote": "",
@@ -1543,7 +1543,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438110"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
     ],
     "warnings": [],
     "notes": [
@@ -1741,128 +1741,6 @@
     ]
   },
   {
-    "id": "grants.gov:360200",
-    "number": "RFA-CK-26-036",
-    "title": "US Travelers Health Research, Surveillance, Communication, and Outreach Network",
-    "funder": "Centers for Disease Control and Prevention - ERA",
-    "url": "https://www.grants.gov/search-results-detail/360200",
-    "programUrl": "",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Thu, Nov 5, 2026",
-      "sponsorIso": "2026-11-05",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Fri, Oct 30, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Wed, Nov 4, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Up to $1,000,000 per award",
-      "amountValue": 1000000,
-      "awards": "1 award",
-      "period": "Not stated",
-      "tiers": "$750,000 to $1,000,000 per award"
-    },
-    "summary": "The NOFO supports CDC\"s efforts to protect U.S. residents traveling internationally. The goal is to help U.S.",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "health research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "Centers for Disease Control and Prevention - ERA",
-      "email": "RYork@cdc.gov",
-      "phone": "404-498-2015"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/360200"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": []
-  },
-  {
-    "id": "grants.gov:358967",
-    "number": "PAR-25-437",
-    "title": "Environmental influences on Child Health Outcomes (ECHO) Cohort Data and Biospecimen Access (X01 Clinical Trial Not Allowed)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/358967",
-    "programUrl": "http://grants.nih.gov/grants/guide/pa-files/PAR-25-437.html",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Wed, Mar 1, 2028",
-      "sponsorIso": "2028-03-01",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Thu, Feb 24, 2028"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Tue, Feb 29, 2028"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "Not stated",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access limited identifiable data or biospecimens from the ECHO Cohort to study high-priority areas of maternal and child health.",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "maternal and child health"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "National Institutes of Health",
-      "email": "grantsinfo@nih.gov",
-      "phone": "301-402-2541"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/358967",
-      "http://grants.nih.gov/grants/guide/pa-files/PAR-25-437.html"
-    ],
-    "warnings": [],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO"
-    ]
-  },
-  {
     "id": "grants.gov:357554",
     "number": "25-515",
     "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
@@ -1986,6 +1864,168 @@
     "notes": [
       "Award count: Not stated, see NOFO",
       "Program page funding: $60,000,000 per year, dependent on the availability of funds."
+    ]
+  },
+  {
+    "id": "grants.gov:353413",
+    "number": "24-564",
+    "title": "IUSE / Professional Formation of Engineers: Revolutionizing Engineering Departments (IUSE/PFE: RED)",
+    "funder": "U.S. National Science Foundation",
+    "url": "https://www.grants.gov/search-results-detail/353413",
+    "programUrl": "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf24-564/solicitation",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Tue, Apr 13, 2027",
+      "sponsorIso": "2027-04-13",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Wed, Apr 7, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Mon, Apr 12, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Up to $2,000,000 per award",
+      "amountValue": 2000000,
+      "awards": "19 awards",
+      "period": "Not stated",
+      "tiers": "Estimated program budget and number of awards are subject to the availability of funds."
+    },
+    "summary": ": Revolutionizing Engineering Departments (hereinafter referred to as RED) is designed to build upon previous efforts in engineering education research.",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": ":",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "education research"
+      ],
+      "projects": []
+    },
+    "score": 5,
+    "officer": {
+      "name": "U.S. National Science Foundation",
+      "email": "grantsgovsupport@nsf.gov",
+      "phone": "703-292-4203"
+    },
+    "contacts": [],
+    "grantees": [
+      {
+        "awardee": "University of South Alabama",
+        "pi": "John Cleary",
+        "year": 2026,
+        "title": "Planning: IUSE/PFE: RED Planning: Strengthening…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624460"
+      },
+      {
+        "awardee": "OHIO STATE UNIVERSITY, THE",
+        "pi": "Allison MacKay",
+        "year": 2026,
+        "title": "IUSE/PFE: RED Innovation: Engineering in Action: A Systems…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2550816"
+      },
+      {
+        "awardee": "Cornell University",
+        "pi": "Susan Daniel",
+        "year": 2025,
+        "title": "IUSE/PFE: RED Innovation: Integrating a Living Laboratory…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449849"
+      },
+      {
+        "awardee": "Louisiana Tech University",
+        "pi": "Collin Wick",
+        "year": 2025,
+        "title": "IUSE/PFE:RED Planning: Multi-Department Culture Change…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449850"
+      },
+      {
+        "awardee": "Bucknell University",
+        "pi": "Richard Cheville",
+        "year": 2020,
+        "title": "IUSE/PFE: RED Innovation: Enabling Convergence in…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2022271"
+      }
+    ],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/353413",
+      "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf24-564/solicitation",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624460",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2550816",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449849",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449850",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2022271"
+    ],
+    "warnings": [],
+    "notes": [
+      "Program page funding: $7,000,000 to $8,000,000"
+    ]
+  },
+  {
+    "id": "grants.gov:358967",
+    "number": "PAR-25-437",
+    "title": "Environmental influences on Child Health Outcomes (ECHO) Cohort Data and Biospecimen Access (X01 Clinical Trial Not Allowed)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/358967",
+    "programUrl": "http://grants.nih.gov/grants/guide/pa-files/PAR-25-437.html",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Wed, Mar 1, 2028",
+      "sponsorIso": "2028-03-01",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Thu, Feb 24, 2028"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Tue, Feb 29, 2028"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
+      "awards": "Not stated",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access limited identifiable data or biospecimens from the ECHO Cohort to study high-priority areas of maternal and child health.",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "maternal and child health"
+      ],
+      "projects": []
+    },
+    "score": 5,
+    "officer": {
+      "name": "National Institutes of Health",
+      "email": "grantsinfo@nih.gov",
+      "phone": "301-402-2541"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/358967",
+      "http://grants.nih.gov/grants/guide/pa-files/PAR-25-437.html"
+    ],
+    "warnings": [],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO",
+      "Award count: Not stated, see NOFO"
     ]
   },
   {
@@ -2129,7 +2169,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Mon, Nov 9, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Total program funding: $3,000,000",
@@ -2194,7 +2236,9 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2407003",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2025093"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
@@ -2757,18 +2801,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Purdue University",
-        "pi": "James Davis",
-        "year": 2025,
-        "title": "Collaborative Research: Planning: CROSS: Building a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
-      },
-      {
         "awardee": "Virginia Polytechnic Institute and State University",
         "pi": "Qin Zhu",
         "year": 2025,
         "title": "EAGER: Securing AI Research: Developing and Validating a…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
+      },
+      {
+        "awardee": "Purdue University",
+        "pi": "James Davis",
+        "year": 2025,
+        "title": "Collaborative Research: Planning: CROSS: Building a…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
       },
       {
         "awardee": "Michigan Technological University",
@@ -2783,8 +2827,8 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
     "warnings": [
@@ -3093,13 +3137,6 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
-        "awardee": "Western Kentucky University",
-        "pi": "Zachary Suriano",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Experiential…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958"
-      },
-      {
         "awardee": "Mississippi State University",
         "pi": "Mohsen Azimi",
         "year": 2026,
@@ -3112,6 +3149,13 @@
         "year": 2026,
         "title": "EPSCoR Graduate Fellowship Program (EGFP): Site in…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
+      },
+      {
+        "awardee": "Auburn University",
+        "pi": "Eric Burkholder",
+        "year": 2026,
+        "title": "NSF EPSCoR Graduate Fellowship Program (EGFP): Promoting…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535050"
       }
     ],
     "seriesNote": "",
@@ -3120,117 +3164,15 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535050"
     ],
     "warnings": [
       "No deadline posted"
     ],
     "notes": [
       "Program page funding: $16,000,000 to $18,000,000"
-    ]
-  },
-  {
-    "id": "grants.gov:350230",
-    "number": "PD-24-1340",
-    "title": "Research in the Formation of Engineers",
-    "funder": "U.S. National Science Foundation",
-    "url": "https://www.grants.gov/search-results-detail/350230",
-    "programUrl": "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
-    "directorate": "ENG",
-    "fieldsNote": "Typical fields — ENG: engineering. Probably needs a partner PI from these fields.",
-    "state": "Awaiting posting",
-    "stateReasons": [
-      "No deadline posted"
-    ],
-    "deadline": {
-      "sponsor": "No deadline posted",
-      "sponsorIso": null,
-      "loi": null,
-      "firstInternal": null,
-      "limited": null,
-      "warnings": [
-        "No deadline posted"
-      ]
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "Not stated",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "The NSF Engineering Directorate (ENG) has launched a multi-year initiative, the Professional Formation of Engineers , to create and support an innovative and inclusive engineering profession for the 21 st century. Professional Formation of Engineers (PFE) refers to the formal and informal processes and value systems by which people become engineers.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "education research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "National Science Foundation",
-      "email": "grantsgovsupport@nsf.gov",
-      "phone": "703-292-4261"
-    },
-    "contacts": [],
-    "grantees": [
-      {
-        "awardee": "University of Nebraska-Lincoln",
-        "pi": "Yunping Liang",
-        "year": 2026,
-        "title": "Collaborative Research: NLI: Design and Development…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625589"
-      },
-      {
-        "awardee": "Drexel University",
-        "pi": "Fernanda Cruz Rios",
-        "year": 2026,
-        "title": "NLI: Research: LEAPS - Leading the Engineering Profession…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579"
-      },
-      {
-        "awardee": "University of Florida",
-        "pi": "Sindia Rivera-Jimenez",
-        "year": 2026,
-        "title": "CAREER: Strengthening Workforce Ecosystems by Understanding…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435"
-      },
-      {
-        "awardee": "Purdue University",
-        "pi": "Kirsten Davis",
-        "year": 2025,
-        "title": "Research: Developing and Piloting a Prompt Engineering…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533"
-      },
-      {
-        "awardee": "University of Nebraska-Lincoln",
-        "pi": "Logan Perry",
-        "year": 2025,
-        "title": "Research: Engineering Preparedness Reimagined: Bridging…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
-      }
-    ],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/350230",
-      "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625589",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
-    ],
-    "warnings": [
-      "No deadline posted"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO"
     ]
   },
   {
@@ -3308,6 +3250,108 @@
       "No deadline posted"
     ],
     "notes": []
+  },
+  {
+    "id": "grants.gov:350230",
+    "number": "PD-24-1340",
+    "title": "Research in the Formation of Engineers",
+    "funder": "U.S. National Science Foundation",
+    "url": "https://www.grants.gov/search-results-detail/350230",
+    "programUrl": "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
+    "directorate": "ENG",
+    "fieldsNote": "Typical fields — ENG: engineering. Probably needs a partner PI from these fields.",
+    "state": "Awaiting posting",
+    "stateReasons": [
+      "No deadline posted"
+    ],
+    "deadline": {
+      "sponsor": "No deadline posted",
+      "sponsorIso": null,
+      "loi": null,
+      "firstInternal": null,
+      "limited": null,
+      "warnings": [
+        "No deadline posted"
+      ]
+    },
+    "money": {
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
+      "awards": "Not stated",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "The NSF Engineering Directorate (ENG) has launched a multi-year initiative, the Professional Formation of Engineers , to create and support an innovative and inclusive engineering profession for the 21 st century. Professional Formation of Engineers (PFE) refers to the formal and informal processes and value systems by which people become engineers.",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "education research"
+      ],
+      "projects": []
+    },
+    "score": 5,
+    "officer": {
+      "name": "National Science Foundation",
+      "email": "grantsgovsupport@nsf.gov",
+      "phone": "703-292-4261"
+    },
+    "contacts": [],
+    "grantees": [
+      {
+        "awardee": "Georgia Tech Research Corporation",
+        "pi": "Jing Wen",
+        "year": 2026,
+        "title": "Collaborative Research: NLI: Design and Development…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625588"
+      },
+      {
+        "awardee": "Drexel University",
+        "pi": "Fernanda Cruz Rios",
+        "year": 2026,
+        "title": "NLI: Research: LEAPS - Leading the Engineering Profession…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579"
+      },
+      {
+        "awardee": "University of Florida",
+        "pi": "Sindia Rivera-Jimenez",
+        "year": 2026,
+        "title": "CAREER: Strengthening Workforce Ecosystems by Understanding…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435"
+      },
+      {
+        "awardee": "Purdue University",
+        "pi": "Kirsten Davis",
+        "year": 2025,
+        "title": "Research: Developing and Piloting a Prompt Engineering…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533"
+      },
+      {
+        "awardee": "University of Nebraska-Lincoln",
+        "pi": "Logan Perry",
+        "year": 2025,
+        "title": "Research: Engineering Preparedness Reimagined: Bridging…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
+      }
+    ],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/350230",
+      "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625588",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
+    ],
+    "warnings": [
+      "No deadline posted"
+    ],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO",
+      "Award count: Not stated, see NOFO"
+    ]
   },
   {
     "id": "grants.gov:361008",
@@ -3701,11 +3745,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476"
       },
       {
-        "awardee": "University of Vermont & State Agricultural College",
-        "pi": "Yves Dubief",
+        "awardee": "University of Pennsylvania",
+        "pi": "Paulo Arratia",
         "year": 2026,
         "title": "Collaborative Research: CBET-EPSRC: Investigation of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868"
       },
       {
         "awardee": "University of Washington",
@@ -3722,7 +3766,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616567",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539083",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2431113"
     ],
     "warnings": [
@@ -3918,6 +3962,120 @@
       "Award count: Not stated, see NOFO",
       "Program officer: Not stated, see NOFO"
     ]
+  },
+  {
+    "id": "grants.gov:364217",
+    "number": "PAR-27-014",
+    "title": "Development and Maintenance of Human and Animal Food Rapid Response Teams",
+    "funder": "Food and Drug Administration",
+    "url": "https://www.grants.gov/search-results-detail/364217",
+    "programUrl": "https://www.grants.gov/search-results-detail/364217",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Awaiting posting",
+    "stateReasons": [
+      "No deadline posted"
+    ],
+    "deadline": {
+      "sponsor": "No deadline posted",
+      "sponsorIso": null,
+      "loi": null,
+      "firstInternal": null,
+      "limited": null,
+      "warnings": [
+        "No deadline posted"
+      ]
+    },
+    "money": {
+      "amount": "Up to $360,000 per award",
+      "amountValue": 360000,
+      "awards": "28 awards",
+      "period": "Not stated",
+      "tiers": "$0 to $360,000 per award"
+    },
+    "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to develop and maintain Rapid Response Teams (RRTs) to facilitate long-term improvements and innovation within the national integrated food safety system by unifying and coordinating federal, state, and local human and animal food (HAF) emergency response efforts including: 1) Strengthening the link among epidemiology, lab, and environmental…",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data sharing"
+      ],
+      "projects": []
+    },
+    "score": 3,
+    "officer": {
+      "name": "Stephanie Bogan\nGrantor",
+      "email": "Danielle.Head@fda.hhs.gov",
+      "phone": "3018276802"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/364217"
+    ],
+    "warnings": [
+      "No deadline posted"
+    ],
+    "notes": []
+  },
+  {
+    "id": "grants.gov:364223",
+    "number": "PAR-27-017",
+    "title": "Flexible Funding Model - Advancing Domestic Mutual Reliance Through Strengthened Infrastructure Development and Maintenance for Manufactured Food Regulatory Programs",
+    "funder": "Food and Drug Administration",
+    "url": "https://www.grants.gov/search-results-detail/364223",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Awaiting posting",
+    "stateReasons": [
+      "No deadline posted"
+    ],
+    "deadline": {
+      "sponsor": "No deadline posted",
+      "sponsorIso": null,
+      "loi": null,
+      "firstInternal": null,
+      "limited": null,
+      "warnings": [
+        "No deadline posted"
+      ]
+    },
+    "money": {
+      "amount": "Up to $450,000 per award",
+      "amountValue": 450000,
+      "awards": "45 awards",
+      "period": "Not stated",
+      "tiers": "$0 to $450,000 per award"
+    },
+    "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to advance manufactured food regulatory program infrastructure capacity and capability to achieve and maintain conformance with the Manufactured Food Regulatory Program Standards (MFRPS) and advance mutual reliance in food safety.",
+    "eligibility": "Limited competition: Limited Competition. See Full Announcement for Details.",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data sharing"
+      ],
+      "projects": []
+    },
+    "score": 3,
+    "officer": {
+      "name": "Stephanie Bogan\nGrantor",
+      "email": "Danielle.Head@fda.hhs.gov",
+      "phone": "3018276802"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/364223"
+    ],
+    "warnings": [
+      "No deadline posted"
+    ],
+    "notes": []
   },
   {
     "id": "grants.gov:363412",
