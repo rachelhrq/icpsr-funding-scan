@@ -169,9 +169,9 @@
     "title": "Cellular Senescence Network (SenNet): SenNet Data Coordination and Integration Center (SenNet DCIC) (UM1 Clinical Trials Not Allowed)",
     "funder": "National Institutes of Health",
     "url": "https://www.grants.gov/search-results-detail/361817",
-    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355199",
-    "directorate": "NIA",
-    "fieldsNote": "Typical fields — NIA: aging research, gerontology, demography, behavioral and social science. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA.",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
     "state": "Active",
     "stateReasons": [],
     "deadline": {
@@ -189,15 +189,15 @@
       "warnings": []
     },
     "money": {
-      "amount": "Application budgets are limited to approximately $3M per year in direct cost but need to reflect the actual needs of the proposed project.",
-      "amountValue": 3000000,
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
       "awards": "1 award",
-      "period": "up to 5 years",
-      "tiers": "NIH Common Fund (Office of Strategic Coordination) intends to fund 1 DCIC award. Funds available for DVC and DCIC awards are $24M per year for fiscal years 2027-2032. Future year amounts will depend on annual appropriations. Only 1 SenNet Organization and Outreach Component (SOOC) will be awarded among the DVC (companion NOFO) and DCIC awards. Budget: Application budgets are limited to approximately $3M per year in direct cost but need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period. The maximum project period is 5 years."
+      "period": "Not stated",
+      "tiers": "No tiers stated"
     },
     "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support the SenNet Data Coordination and Integration Center (SenNet DCIC) as a core component of Stage 2 of the NIH Common Fund Cellular Senescence Network (SenNet).",
     "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "piEligibility": "",
     "inherited": "",
     "whyFit": {
       "terms": [
@@ -213,21 +213,15 @@
     },
     "score": 11,
     "officer": {
-      "name": "Common Fund Cellular Senescence Program",
+      "name": "National Institutes of Health",
       "email": "CS2@nih.gov",
-      "phone": null
+      "phone": "301-402-2541"
     },
-    "contacts": [
-      {
-        "name": "Common Fund Cellular Senescence Program",
-        "email": "CS2@nih.gov"
-      }
-    ],
+    "contacts": [],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/361817",
-      "https://www.grants.gov/grantsws/rest/opportunity/att/download/355199"
+      "https://www.grants.gov/search-results-detail/361817"
     ],
     "warnings": [],
     "notes": [
@@ -375,18 +369,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693"
       },
       {
-        "awardee": "University of Southern California",
-        "pi": "Mengyuan Li",
-        "year": 2026,
-        "title": "CICI: UCSS: FILOLI: Auditable and Side-Channel-Resilient…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950"
-      },
-      {
         "awardee": "New York University",
         "pi": "Justin Cappos",
         "year": 2026,
         "title": "CICI: TCR: Improving Computational Research Reproducibility",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
+      },
+      {
+        "awardee": "University of Southern California",
+        "pi": "Mengyuan Li",
+        "year": 2026,
+        "title": "CICI: UCSS: FILOLI: Auditable and Side-Channel-Resilient…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950"
       },
       {
         "awardee": "University of Illinois at Urbana-Champaign",
@@ -402,8 +396,8 @@
       "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
     ],
     "warnings": [],
@@ -585,122 +579,6 @@
     ]
   },
   {
-    "id": "grants.gov:363765",
-    "number": "LB21-FY27",
-    "title": "Laura Bush 21st Century Librarian Program (2027)",
-    "funder": "Institute of Museum and Library Services",
-    "url": "https://www.grants.gov/search-results-detail/363765",
-    "programUrl": "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/laura-bush-21st-century-librarian-program",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Nov 13, 2026",
-      "sponsorIso": "2026-11-13",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Nov 12, 2026"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $1,000,000 per award",
-      "amountValue": 1000000,
-      "awards": "35 awards",
-      "period": "Not stated",
-      "tiers": "$75,000 to $1,000,000 per award"
-    },
-    "summary": "Laura Bush 21st Century Librarian (LB21) projects build a library and archival workforce that can meet the information needs of communities of all types and sizes and increase the institutional capacity of libraries, archives, and library and information science graduate programs across the country.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "archives"
-      ],
-      "projects": []
-    },
-    "score": 7,
-    "officer": {
-      "name": "Institute of Museum and Library Services",
-      "email": "imls-librarygrants@imls.gov",
-      "phone": "202-653-4634"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363765",
-      "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/laura-bush-21st-century-librarian-program"
-    ],
-    "warnings": [],
-    "notes": []
-  },
-  {
-    "id": "grants.gov:363766",
-    "number": "NLG-LIBRARIES-FY27",
-    "title": "National Leadership Grants for Libraries (2027)",
-    "funder": "Institute of Museum and Library Services",
-    "url": "https://www.grants.gov/search-results-detail/363766",
-    "programUrl": "https://imls.gov/find-funding/funding-opportunities/grant-programs/national-leadership-grants-for-libraries",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Nov 13, 2026",
-      "sponsorIso": "2026-11-13",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Nov 12, 2026"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $1,000,000 per award",
-      "amountValue": 1000000,
-      "awards": "45 awards",
-      "period": "Not stated",
-      "tiers": "$25,000 to $1,000,000 per award"
-    },
-    "summary": "National Leadership Grants for Libraries (NLG-L) projects enhance the quality of library services nationwide.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "archives"
-      ],
-      "projects": []
-    },
-    "score": 7,
-    "officer": {
-      "name": "Institute of Museum and Library Services",
-      "email": "imls-librarygrants@imls.gov",
-      "phone": "202-653-4634"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363766",
-      "https://imls.gov/find-funding/funding-opportunities/grant-programs/national-leadership-grants-for-libraries"
-    ],
-    "warnings": [],
-    "notes": []
-  },
-  {
     "id": "grants.gov:347331",
     "number": "23-573",
     "title": "Archaeometry (AMTRY)",
@@ -773,261 +651,6 @@
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
       "Program page funding: $600,000 to $700,000"
-    ]
-  },
-  {
-    "id": "grants.gov:363771",
-    "number": "IGSM-FY27",
-    "title": "Inspire Grants for Small Museums (2027)",
-    "funder": "Institute of Museum and Library Services",
-    "url": "https://www.grants.gov/search-results-detail/363771",
-    "programUrl": "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/inspire-grants-for-small-museums",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Nov 13, 2026",
-      "sponsorIso": "2026-11-13",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Nov 12, 2026"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $75,000 per award",
-      "amountValue": 75000,
-      "awards": "75 awards",
-      "period": "Not stated",
-      "tiers": "$5,000 to $75,000 per award"
-    },
-    "summary": "Inspire Grants for Small Museums (Inspire) is a special initiative of the Museums for America grant program designed to support small museums of all disciplines, including small rural or small remote institutions and small museums that have not previously received federal funding.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "collections stewardship"
-      ],
-      "projects": []
-    },
-    "score": 7,
-    "officer": {
-      "name": "Institute of Museum and Library Services",
-      "email": "imls-museumgrants@imls.gov",
-      "phone": "202-653-4634"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363771",
-      "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/inspire-grants-for-small-museums"
-    ],
-    "warnings": [],
-    "notes": []
-  },
-  {
-    "id": "grants.gov:363768",
-    "number": "MFA-FY27",
-    "title": "Museums for America (2027)",
-    "funder": "Institute of Museum and Library Services",
-    "url": "https://www.grants.gov/search-results-detail/363768",
-    "programUrl": "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/museums-for-america",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Nov 13, 2026",
-      "sponsorIso": "2026-11-13",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Nov 12, 2026"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $350,000 per award",
-      "amountValue": 350000,
-      "awards": "122 awards",
-      "period": "Not stated",
-      "tiers": "$5,000 to $350,000 per award"
-    },
-    "summary": "he Museums for America (MFA) program invests in museums of all sizes – from small to large – and disciplines in project-based efforts to serve the public through educational programs and exhibits, community partnerships, and collections stewardship activities.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "collections stewardship"
-      ],
-      "projects": []
-    },
-    "score": 7,
-    "officer": {
-      "name": "Institute of Museum and Library Services",
-      "email": "imls-museumgrants@imls.gov",
-      "phone": "202-653-4634"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363768",
-      "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/museums-for-america"
-    ],
-    "warnings": [],
-    "notes": []
-  },
-  {
-    "id": "grants.gov:359740",
-    "number": "RFA-AG-27-010",
-    "title": "Data Coordinating Center for the Aging and Alzheimer’s Disease Mouse Brain Atlas (AD-MBA) (U24 Clinical Trial Not Allowed)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/359740",
-    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/354912",
-    "directorate": "NIA",
-    "fieldsNote": "Typical fields — NIA: aging research, gerontology, demography, behavioral and social science. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA.",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Tue, Nov 10, 2026",
-      "sponsorIso": "2026-11-10",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Wed, Nov 4, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Application budgets are not limited but need to reflect the actual needs of the proposed project.",
-      "amountValue": null,
-      "awards": "1 award",
-      "period": "up to 5 years",
-      "tiers": "NIA intends to commit $2.5 million in FY 2027 to fund 1 award. Budget: Application budgets are not limited but need to reflect the actual needs of the proposed project. Project period: The maximum project period is 5 years."
-    },
-    "summary": "This Notice of Funding Opportunity (NOFO) invites applications proposing a Data Coordinating Center that integrates and disseminates multiscale mouse brain datasets for the aging and Alzheimer's disease (AD) research community.",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "data infrastructure"
-      ],
-      "projects": [
-        {
-          "project": "NIA SBE Consortium Coordinating Center, U24AG076462",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 6,
-    "officer": {
-      "name": "National Institute on Aging (NIA)",
-      "email": "NIA-NOFO-Scientific@nih.gov",
-      "phone": null
-    },
-    "contacts": [
-      {
-        "name": "National Institute on Aging (NIA)",
-        "email": "NIA-NOFO-Scientific@nih.gov"
-      }
-    ],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/359740",
-      "https://www.grants.gov/grantsws/rest/opportunity/att/download/354912"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO"
-    ]
-  },
-  {
-    "id": "grants.gov:360004",
-    "number": "NNH25ZDA001N-SCUBED",
-    "title": "ROSES 2025: C.2 Solar System Science",
-    "funder": "NASA Headquarters",
-    "url": "https://www.grants.gov/search-results-detail/360004",
-    "programUrl": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={C92A28D2-9E30-4149-24B7-8A40ED4F564B}&path=&method=init",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Thu, Nov 12, 2026",
-      "sponsorIso": "2026-11-12",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Fri, Nov 6, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Wed, Nov 11, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "Not stated",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "This program element does not have a proposal due date. Proposals may be submitted at any time, pending certain eligibility timing issues related to resubmissions and duplicate proposal avoidance, see the program element text and appropriate overview appendix (e.g., B.1 or C.1). The date shown of 8/1/2026 is the last day that proposals may be submitted subject to the ROSES-25 rules and the current GCAM.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "data archiving"
-      ],
-      "projects": []
-    },
-    "score": 6,
-    "officer": {
-      "name": "Caleb  Schuler\nGrantor",
-      "email": "hq-scubed@mail.nasa.gov",
-      "phone": "2406169381"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/360004",
-      "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={C92A28D2-9E30-4149-24B7-8A40ED4F564B}&path=&method=init"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO"
     ]
   },
   {
@@ -2147,105 +1770,6 @@
     ]
   },
   {
-    "id": "grants.gov:363764",
-    "number": "20-558",
-    "title": "PFE: Research Initiation in Engineering Formation (PFE: RIEF)",
-    "funder": "U.S. National Science Foundation",
-    "url": "https://www.grants.gov/search-results-detail/363764",
-    "programUrl": "https://www.nsf.gov/funding/opportunities/pfe-rief-pfe-research-initiation-engineering-formation/nsf20-558/solicitation",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Tue, Nov 10, 2026",
-      "sponsorIso": "2026-11-10",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Wed, Nov 4, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Mon, Nov 9, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Total program funding: $3,000,000",
-      "amountValue": 3000000,
-      "awards": "15 awards",
-      "period": "Not stated",
-      "tiers": "Estimated program budget, number of awards and average award size/duration are subject to the availability of funds."
-    },
-    "summary": ": The PFE: Research Initiation in Engineering Formation (PFE: RIEF) program has two goals: 1) Support research in the Professional Formation of Engineers (PFE), and 2) Increase the community of researchers conducting PFE research. PIs are expected to have little or no experience conducting social science or education research.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": ":",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "education research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "U.S. National Science Foundation",
-      "email": "grantsgovsupport@nsf.gov",
-      "phone": "703-292-4203"
-    },
-    "contacts": [],
-    "grantees": [
-      {
-        "awardee": "University of Pittsburgh",
-        "pi": "Na Du",
-        "year": 2026,
-        "title": "Collaborative Research: Research Initiation: Forming…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605809"
-      },
-      {
-        "awardee": "West Virginia University Research Corporation",
-        "pi": "Leslie Hopkinson",
-        "year": 2024,
-        "title": "Research Initiation: Investigating engineering identity and…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2406798"
-      },
-      {
-        "awardee": "DOANE UNIVERSITY",
-        "pi": "Joel TerMaat",
-        "year": 2024,
-        "title": "RUI: Research Initiation: Investigating the impact of the…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2407003"
-      },
-      {
-        "awardee": "Campbell University",
-        "pi": "Alison Polasik",
-        "year": 2020,
-        "title": "Research Initiation:  Computational Modeling in the…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2025093"
-      }
-    ],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363764",
-      "https://www.nsf.gov/funding/opportunities/pfe-rief-pfe-research-initiation-engineering-formation/nsf20-558/solicitation",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605809",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2406798",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2407003",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2025093"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO",
-      "Program page funding: $3,000,000"
-    ]
-  },
-  {
     "id": "grants.gov:345738",
     "number": "RFA-OH-24-001",
     "title": "National Center for Construction Safety and Health Research and Translation (U54)",
@@ -2481,6 +2005,67 @@
     ],
     "warnings": [],
     "notes": [
+      "Award count: Not stated, see NOFO"
+    ]
+  },
+  {
+    "id": "grants.gov:364221",
+    "number": "NNH25ZDA001N-ATP",
+    "title": "ROSES 2025:  D.10 Astrophysics Theory",
+    "funder": "NASA Headquarters",
+    "url": "https://www.grants.gov/search-results-detail/364221",
+    "programUrl": "https://solicitation.nasaprs.com/NNH25ZDA001N-ATP",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Wed, Feb 3, 2027",
+      "sponsorIso": "2027-02-03",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Thu, Jan 28, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Tue, Feb 2, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
+      "awards": "Not stated",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "NOTICE: Amended November 5, 2026. This amendment presents a new program element in ROSES-2025 . Neither NOIs nor Step-1 Proposals are requested. Proposals are due February 3, 2027. Proposals submitted to this program will be evaluated using dual-anonymous peer review (DAPR).",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data management plan"
+      ],
+      "projects": []
+    },
+    "score": 3,
+    "officer": {
+      "name": "Caleb  Schuler\nGrantor",
+      "email": "HQ-ATP@mail.nasa.gov",
+      "phone": "2406169381"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/364221",
+      "https://solicitation.nasaprs.com/NNH25ZDA001N-ATP"
+    ],
+    "warnings": [],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO"
     ]
   },
@@ -2801,18 +2386,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Virginia Polytechnic Institute and State University",
-        "pi": "Qin Zhu",
-        "year": 2025,
-        "title": "EAGER: Securing AI Research: Developing and Validating a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
-      },
-      {
         "awardee": "Purdue University",
         "pi": "James Davis",
         "year": 2025,
         "title": "Collaborative Research: Planning: CROSS: Building a…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
+      },
+      {
+        "awardee": "Virginia Polytechnic Institute and State University",
+        "pi": "Qin Zhu",
+        "year": 2025,
+        "title": "EAGER: Securing AI Research: Developing and Validating a…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450"
       },
       {
         "awardee": "Michigan Technological University",
@@ -2827,8 +2412,8 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
     "warnings": [
@@ -3028,18 +2613,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612"
       },
       {
-        "awardee": "Northwestern University at Chicago",
-        "pi": "Bahador Bahmani",
-        "year": 2026,
-        "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
-      },
-      {
         "awardee": "University of Wisconsin-Madison",
         "pi": "Wenxiao Pan",
         "year": 2026,
         "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
+      },
+      {
+        "awardee": "Northwestern University at Chicago",
+        "pi": "Bahador Bahmani",
+        "year": 2026,
+        "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
       },
       {
         "awardee": "Pennsylvania State Univ University Park",
@@ -3061,8 +2646,8 @@
       "https://www.grants.gov/search-results-detail/356055",
       "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552620",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2614637"
     ],
@@ -3137,6 +2722,13 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
+        "awardee": "Western Kentucky University",
+        "pi": "Zachary Suriano",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Experiential…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958"
+      },
+      {
         "awardee": "Mississippi State University",
         "pi": "Mohsen Azimi",
         "year": 2026,
@@ -3149,13 +2741,6 @@
         "year": 2026,
         "title": "EPSCoR Graduate Fellowship Program (EGFP): Site in…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
-      },
-      {
-        "awardee": "Auburn University",
-        "pi": "Eric Burkholder",
-        "year": 2026,
-        "title": "NSF EPSCoR Graduate Fellowship Program (EGFP): Promoting…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535050"
       }
     ],
     "seriesNote": "",
@@ -3164,9 +2749,9 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535050"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
     ],
     "warnings": [
       "No deadline posted"
@@ -3254,7 +2839,7 @@
   {
     "id": "grants.gov:350230",
     "number": "PD-24-1340",
-    "title": "Research in the Formation of Engineers",
+    "title": "Research in the Formation of Engineers (RFE)",
     "funder": "U.S. National Science Foundation",
     "url": "https://www.grants.gov/search-results-detail/350230",
     "programUrl": "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
@@ -3262,7 +2847,7 @@
     "fieldsNote": "Typical fields — ENG: engineering. Probably needs a partner PI from these fields.",
     "state": "Awaiting posting",
     "stateReasons": [
-      "No deadline posted"
+      "Placeholder deadline (more than 2 years out)"
     ],
     "deadline": {
       "sponsor": "No deadline posted",
@@ -3293,57 +2878,57 @@
     },
     "score": 5,
     "officer": {
-      "name": "National Science Foundation",
+      "name": "U.S. National Science Foundation",
       "email": "grantsgovsupport@nsf.gov",
-      "phone": "703-292-4261"
+      "phone": "703-292-4203"
     },
     "contacts": [],
     "grantees": [
       {
-        "awardee": "Georgia Tech Research Corporation",
-        "pi": "Jing Wen",
-        "year": 2026,
-        "title": "Collaborative Research: NLI: Design and Development…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625588"
-      },
-      {
-        "awardee": "Drexel University",
-        "pi": "Fernanda Cruz Rios",
-        "year": 2026,
-        "title": "NLI: Research: LEAPS - Leading the Engineering Profession…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579"
-      },
-      {
-        "awardee": "University of Florida",
-        "pi": "Sindia Rivera-Jimenez",
-        "year": 2026,
-        "title": "CAREER: Strengthening Workforce Ecosystems by Understanding…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435"
-      },
-      {
         "awardee": "Purdue University",
-        "pi": "Kirsten Davis",
+        "pi": "Xinyu Zhang",
         "year": 2025,
-        "title": "Research: Developing and Piloting a Prompt Engineering…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533"
+        "title": "Collaborative Research: NLI: Forming Ethical Engineers…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640"
       },
       {
-        "awardee": "University of Nebraska-Lincoln",
-        "pi": "Logan Perry",
+        "awardee": "University of Pennsylvania",
+        "pi": "Dustyn Roberts",
         "year": 2025,
-        "title": "Research: Engineering Preparedness Reimagined: Bridging…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
+        "title": "NLI: Design and Development: A Framework for the…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677"
+      },
+      {
+        "awardee": "University of Wisconsin-Madison",
+        "pi": "Andrea Hicks",
+        "year": 2025,
+        "title": "NLI: Research: Undergraduate Sustainability Engineering…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393"
+      },
+      {
+        "awardee": "Northeastern University",
+        "pi": "Aileen Huang-Saad",
+        "year": 2025,
+        "title": "Conference: Biomedical Engineering/Bioengineering…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355"
+      },
+      {
+        "awardee": "Rochester Institute of Tech",
+        "pi": "Ashish Agrawal",
+        "year": 2025,
+        "title": "Collaborative Research: Faculty and Student Practices that…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
       }
     ],
     "seriesNote": "",
     "sources": [
       "https://www.grants.gov/search-results-detail/350230",
       "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625588",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2625579",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2541435",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2452533",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533448"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
     ],
     "warnings": [
       "No deadline posted"
@@ -3519,11 +3104,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "Arizona State University",
-        "pi": "Richard Rushforth",
+        "awardee": "University of California-Santa Barbara",
+        "pi": "Kathy Baylis",
         "year": 2026,
-        "title": "GCR: Understanding and Interrupting Cascading Heat Failures…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617920"
+        "title": "Collaborative Research: GCR: A new scientific framework for…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
       }
     ],
     "seriesNote": "",
@@ -3534,7 +3119,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617920"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
     ],
     "warnings": [
       "No deadline posted"
@@ -3628,11 +3213,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547"
       },
       {
-        "awardee": "Emory University",
-        "pi": "Joseph Sutherland",
+        "awardee": "Washington University",
+        "pi": "Daniel Butler",
         "year": 2025,
         "title": "Collaborative Research: The State of the State: Archival…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209"
       },
       {
         "awardee": "University of Illinois at Chicago",
@@ -3649,7 +3234,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2554173",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445924",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534667"
     ],
     "warnings": [
@@ -3745,11 +3330,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476"
       },
       {
-        "awardee": "University of Pennsylvania",
-        "pi": "Paulo Arratia",
+        "awardee": "University of Vermont & State Agricultural College",
+        "pi": "Yves Dubief",
         "year": 2026,
         "title": "Collaborative Research: CBET-EPSRC: Investigation of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869"
       },
       {
         "awardee": "University of Washington",
@@ -3766,7 +3351,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616567",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539083",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2431113"
     ],
     "warnings": [
