@@ -119,11 +119,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046"
       },
       {
-        "awardee": "SUNY at Buffalo",
-        "pi": "Olga Wodo",
+        "awardee": "Purdue University",
+        "pi": "Alejandro Strachan",
         "year": 2026,
         "title": "Collaborative Research: Disciplinary Improvements: Agentic…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052"
       },
       {
         "awardee": "University of Florida",
@@ -152,7 +152,7 @@
       "https://www.grants.gov/search-results-detail/358036",
       "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624046",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624051",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624052",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531902",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2609616",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2531903"
@@ -186,7 +186,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Fri, Nov 20, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Not stated, see announcement",
@@ -223,7 +225,9 @@
     "sources": [
       "https://www.grants.gov/search-results-detail/361817"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO"
     ]
@@ -355,11 +359,11 @@
     ],
     "grantees": [
       {
-        "awardee": "Lehigh University",
+        "awardee": "Kansas State University",
         "pi": "Xiaolong Guo",
         "year": 2026,
         "title": "CICI: IPAAI: XAI-Driven Data Forensics for Nuclear Edge…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613797"
       },
       {
         "awardee": "University of Illinois at Urbana-Champaign",
@@ -369,11 +373,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693"
       },
       {
-        "awardee": "New York University",
-        "pi": "Justin Cappos",
+        "awardee": "University of Illinois at Urbana-Champaign",
+        "pi": "Xiaojing Liao",
         "year": 2026,
-        "title": "CICI: TCR: Improving Computational Research Reproducibility",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
+        "title": "CICI: TCR: Enabling Next-Generation Security Operations…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
       },
       {
         "awardee": "University of Southern California",
@@ -383,22 +387,22 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950"
       },
       {
-        "awardee": "University of Illinois at Urbana-Champaign",
-        "pi": "Xiaojing Liao",
+        "awardee": "New York University",
+        "pi": "Justin Cappos",
         "year": 2026,
-        "title": "CICI: TCR: Enabling Next-Generation Security Operations…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
+        "title": "CICI: TCR: Improving Computational Research Reproducibility",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
       }
     ],
     "seriesNote": "",
     "sources": [
       "https://www.grants.gov/search-results-detail/358004",
       "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613797",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
     ],
     "warnings": [],
     "notes": [
@@ -411,9 +415,9 @@
     "title": "Cellular Senescence Network (SenNet): Discovery, Validation Centers (UM1 Clinical Trials Not Allowed)",
     "funder": "National Institutes of Health",
     "url": "https://www.grants.gov/search-results-detail/359169",
-    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355198",
-    "directorate": "NIA",
-    "fieldsNote": "Typical fields — NIA: aging research, gerontology, demography, behavioral and social science. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA.",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
     "state": "Active",
     "stateReasons": [],
     "deadline": {
@@ -428,18 +432,20 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Fri, Nov 20, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
-      "amount": "Application budgets are limited to approximately $3M per year in direct cost but need to reflect the actual needs of the proposed project.",
-      "amountValue": 3000000,
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
       "awards": "25 awards",
-      "period": "up to 5 years",
-      "tiers": "NIH Common Fund (Office of Strategic Coordination) intends to fund 5-6 DVC awards corresponding to a total of $24M per year for fiscal years 2027-2032. Future year amounts will depend on annual appropriations. Only 1SenNet Organization and Outreach Component (SOOC) will be awarded among the DVC and DCIC awards (this and companion DCIC NOFO). Budget: Application budgets are limited to approximately $3M per year in direct cost but need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period. The maximum project period is 5 years."
+      "period": "Not stated",
+      "tiers": "No tiers stated"
     },
     "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support SenNet Discovery and Validation Centers (SenNet DVCs) as a core component of Stage 2 of the NIH Common Fund Cellular Senescence Network (SenNet).",
     "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "piEligibility": "",
     "inherited": "",
     "whyFit": {
       "terms": [
@@ -454,23 +460,19 @@
     },
     "score": 8,
     "officer": {
-      "name": "Common Fund Cellular Senescence Program",
+      "name": "National Institutes of Health",
       "email": "CS2@nih.gov",
-      "phone": null
+      "phone": "301-402-2541"
     },
-    "contacts": [
-      {
-        "name": "Common Fund Cellular Senescence Program",
-        "email": "CS2@nih.gov"
-      }
-    ],
+    "contacts": [],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/359169",
-      "https://www.grants.gov/grantsws/rest/opportunity/att/download/355198"
+      "https://www.grants.gov/search-results-detail/359169"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO"
     ]
@@ -1130,18 +1132,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219"
       },
       {
+        "awardee": "University of Central Oklahoma",
+        "pi": "Evan Lemley",
+        "year": 2026,
+        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539518"
+      },
+      {
         "awardee": "University of Nebraska-Lincoln",
         "pi": "Matthew Andrews",
         "year": 2026,
         "title": "E-CORE: Nebraska Strengthening Partnerships for Innovation…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252"
-      },
-      {
-        "awardee": "University of Oklahoma Norman Campus",
-        "pi": "Chongle Pan",
-        "year": 2026,
-        "title": "Collaborative Research: E-CORE: Oklahoma Research…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517"
       },
       {
         "awardee": "University of Puerto Rico Mayaguez",
@@ -1151,11 +1153,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
       },
       {
-        "awardee": "Mayville State University",
-        "pi": "Khwaja Hossain",
+        "awardee": "Turtle Mountain Community College",
+        "pi": "Austin Allard",
         "year": 2025,
         "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438108"
       }
     ],
     "seriesNote": "",
@@ -1163,10 +1165,10 @@
       "https://www.grants.gov/search-results-detail/357725",
       "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539518",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539517",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438111"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438108"
     ],
     "warnings": [],
     "notes": [
@@ -1176,75 +1178,13 @@
     ]
   },
   {
-    "id": "grants.gov:363047",
-    "number": "HHS-2026-ACF-ECD-TP-0039",
-    "title": "Preschool Development Grant Birth Through Five (PDG B-5) SMART Grant",
-    "funder": "Administration for Children and Families",
-    "url": "https://www.grants.gov/search-results-detail/363047",
-    "programUrl": "",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Fri, Nov 20, 2026",
-      "sponsorIso": "2026-11-20",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Mon, Nov 16, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Thu, Nov 19, 2026"
-      },
-      "warnings": []
-    },
-    "money": {
-      "amount": "Up to $15,000,000 per award",
-      "amountValue": 15000000,
-      "awards": "25 awards",
-      "period": "Not stated",
-      "tiers": "$500,000 to $15,000,000 per award"
-    },
-    "summary": "This NOFO is modified. The webinar link was changed and the ECD website address changed. The U.S. Department of Health and Human Services (HHS), Administration for Children and Families (ACF), seeks applications for the Preschool Development Grant Birth through Five (PDG B-5) SMART Grant: Strategic Measurement, Analytics, and Results using Technology.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "data infrastructure"
-      ],
-      "projects": [
-        {
-          "project": "CFData",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 6,
-    "officer": {
-      "name": "Administration for Children and Families",
-      "email": "Richard.Gonzales@acf.hhs.gov",
-      "phone": "202-690-5840"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/363047"
-    ],
-    "warnings": [],
-    "notes": []
-  },
-  {
     "id": "grants.gov:361104",
     "number": "PAR-27-069",
     "title": "Accelerating Discovery through Partnered Research with All of Us to Analyze Participant Biospecimens (X01 Clinical Trial Not Allowed)",
     "funder": "National Institutes of Health",
     "url": "https://www.grants.gov/search-results-detail/361104",
-    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/352263",
-    "directorate": "PRECMED",
+    "programUrl": "",
+    "directorate": "",
     "fieldsNote": "",
     "state": "Active",
     "stateReasons": [],
@@ -1263,15 +1203,15 @@
       "warnings": []
     },
     "money": {
-      "amount": "Not Applicable. X01 resource access awards do not provide funding.",
+      "amount": "Not stated, see announcement",
       "amountValue": null,
       "awards": "Not stated",
-      "period": "up to 3 years",
-      "tiers": "These awards do not provide funding. The number of awards is contingent upon the number of meritorious applications and the capacity of the All of Us Research Program. Budget: Not Applicable. X01 resource access awards do not provide funding. Project period: The scope of the proposed project should determine the project period. The maximum project period is 3 years."
+      "period": "Not stated",
+      "tiers": "No tiers stated"
     },
-    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access stored blood plasma, blood serum, and extracted DNA from the",
+    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access stored blood plasma, blood serum, and extracted DNA from the All of Us Research Program supported Biobank to advance the program's mission of accelerating health research and medical breakthroughs, enabling individualized prevention, treatment, and care for all of us.All of…",
     "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "piEligibility": "",
     "inherited": "",
     "whyFit": {
       "terms": [
@@ -1281,21 +1221,15 @@
     },
     "score": 5,
     "officer": {
-      "name": "Innovative Collaborations and Ancillary Studies Branch",
+      "name": "National Institutes of Health",
       "email": "AoUAncillaryStudies@od.nih.gov",
-      "phone": null
+      "phone": "301-402-2541"
     },
-    "contacts": [
-      {
-        "name": "Innovative Collaborations and Ancillary Studies Branch",
-        "email": "AoUAncillaryStudies@od.nih.gov"
-      }
-    ],
+    "contacts": [],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/361104",
-      "https://www.grants.gov/grantsws/rest/opportunity/att/download/352263"
+      "https://www.grants.gov/search-results-detail/361104"
     ],
     "warnings": [],
     "notes": [
@@ -1459,11 +1393,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2310255"
       },
       {
-        "awardee": "Purdue University",
-        "pi": "Khair Al Shamaileh",
+        "awardee": "University of North Dakota Main Campus",
+        "pi": "Naima Kaabouch",
         "year": 2020,
         "title": "Collaborative Research: SaTC: CORE: Small: UAV-NetSAFE.COM…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2006662"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2006674"
       },
       {
         "awardee": "Vanderbilt University",
@@ -1480,7 +1414,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2331191",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2316833",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2310255",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2006662",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2006674",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=1744334"
     ],
     "warnings": [],
@@ -2386,11 +2320,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Purdue University",
-        "pi": "James Davis",
+        "awardee": "Loyola University of Chicago",
+        "pi": "George Thiruvathukal",
         "year": 2025,
         "title": "Collaborative Research: Planning: CROSS: Building a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309"
       },
       {
         "awardee": "Virginia Polytechnic Institute and State University",
@@ -2412,7 +2346,7 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
@@ -2613,18 +2547,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612"
       },
       {
-        "awardee": "University of Wisconsin-Madison",
-        "pi": "Wenxiao Pan",
-        "year": 2026,
-        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
-      },
-      {
         "awardee": "Northwestern University at Chicago",
         "pi": "Bahador Bahmani",
         "year": 2026,
         "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
+      },
+      {
+        "awardee": "University of Wisconsin-Madison",
+        "pi": "Wenxiao Pan",
+        "year": 2026,
+        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
       },
       {
         "awardee": "Pennsylvania State Univ University Park",
@@ -2646,8 +2580,8 @@
       "https://www.grants.gov/search-results-detail/356055",
       "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552620",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2614637"
     ],
@@ -2722,18 +2656,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
+        "awardee": "University of South Carolina at Columbia",
+        "pi": "Lingyu Yu",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Empowering STEM…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+      },
+      {
         "awardee": "Western Kentucky University",
         "pi": "Zachary Suriano",
         "year": 2026,
         "title": "EPSCoR Graduate Fellowship Program (EGFP): Experiential…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958"
-      },
-      {
-        "awardee": "Mississippi State University",
-        "pi": "Mohsen Azimi",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP)…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453"
       },
       {
         "awardee": "University of Arkansas",
@@ -2749,8 +2683,8 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
     ],
     "warnings": [
@@ -2913,11 +2847,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355"
       },
       {
-        "awardee": "Rochester Institute of Tech",
-        "pi": "Ashish Agrawal",
+        "awardee": "Virginia Polytechnic Institute and State University",
+        "pi": "Mark Huerta",
         "year": 2025,
         "title": "Collaborative Research: Faculty and Student Practices that…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515547"
       }
     ],
     "seriesNote": "",
@@ -2928,7 +2862,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515547"
     ],
     "warnings": [
       "No deadline posted"
@@ -3484,6 +3418,66 @@
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
       "Program officer: Not stated, see NOFO"
+    ]
+  },
+  {
+    "id": "grants.gov:360883",
+    "number": "PAR-27-056",
+    "title": "Limited Competition: Institutional Development Award (IDeA) for Clinical & Translational Research (CTR) (P30 - CT Optional)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/360883",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Awaiting posting",
+    "stateReasons": [
+      "Placeholder deadline (more than 2 years out)"
+    ],
+    "deadline": {
+      "sponsor": "No deadline posted",
+      "sponsorIso": null,
+      "loi": null,
+      "firstInternal": null,
+      "limited": null,
+      "warnings": [
+        "No deadline posted"
+      ]
+    },
+    "money": {
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
+      "awards": "Not stated",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "The Institutional Development Award (IDeA) program develops biomedical research capacity in states that have historically received low levels of NIH funding (IDeA states). The IDeA Clinical & Translational Research (CTR) program supports two programmatic tracks to build clinical and translational (C&T) research capacity to enable research on diseases and health challenges prevalent in IDeA states.",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "health research"
+      ],
+      "projects": []
+    },
+    "score": 5,
+    "officer": {
+      "name": "National Institutes of Health",
+      "email": "NIGMS_IDeA-CTR@mail.nih.gov",
+      "phone": "301-402-2541"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/360883"
+    ],
+    "warnings": [
+      "No deadline posted"
+    ],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO",
+      "Award count: Not stated, see NOFO"
     ]
   },
   {
