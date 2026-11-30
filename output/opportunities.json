@@ -164,75 +164,6 @@
     ]
   },
   {
-    "id": "grants.gov:361817",
-    "number": "RFA-RM-27-025",
-    "title": "Cellular Senescence Network (SenNet): SenNet Data Coordination and Integration Center (SenNet DCIC) (UM1 Clinical Trials Not Allowed)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/361817",
-    "programUrl": "",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Mon, Nov 23, 2026",
-      "sponsorIso": "2026-11-23",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Tue, Nov 17, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Fri, Nov 20, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "1 award",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support the SenNet Data Coordination and Integration Center (SenNet DCIC) as a core component of Stage 2 of the NIH Common Fund Cellular Senescence Network (SenNet).",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "metadata",
-        "data infrastructure"
-      ],
-      "projects": [
-        {
-          "project": "ICPSR general repository services",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 11,
-    "officer": {
-      "name": "National Institutes of Health",
-      "email": "CS2@nih.gov",
-      "phone": "301-402-2541"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/361817"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO"
-    ]
-  },
-  {
     "id": "grants.gov:361480",
     "number": "20260511-PCS",
     "title": "Collections Stewardship",
@@ -410,74 +341,6 @@
     ]
   },
   {
-    "id": "grants.gov:359169",
-    "number": "RFA-RM-27-016",
-    "title": "Cellular Senescence Network (SenNet): Discovery, Validation Centers (UM1 Clinical Trials Not Allowed)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/359169",
-    "programUrl": "",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Mon, Nov 23, 2026",
-      "sponsorIso": "2026-11-23",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Tue, Nov 17, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Fri, Nov 20, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "25 awards",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support SenNet Discovery and Validation Centers (SenNet DVCs) as a core component of Stage 2 of the NIH Common Fund Cellular Senescence Network (SenNet).",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "metadata"
-      ],
-      "projects": [
-        {
-          "project": "ICPSR general repository services",
-          "contact": "(staff to fill in)"
-        }
-      ]
-    },
-    "score": 8,
-    "officer": {
-      "name": "National Institutes of Health",
-      "email": "CS2@nih.gov",
-      "phone": "301-402-2541"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/359169"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO"
-    ]
-  },
-  {
     "id": "grants.gov:363268",
     "number": "26-512",
     "title": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
@@ -603,7 +466,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Mon, Nov 30, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Total program funding: $600,000 to $700,000",
@@ -648,7 +513,9 @@
       "https://www.grants.gov/search-results-detail/347331",
       "https://www.nsf.gov/funding/opportunities/amtry-archaeometry/nsf23-573/solicitation"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": [
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
@@ -1125,6 +992,13 @@
     "contacts": [],
     "grantees": [
       {
+        "awardee": "University of South Dakota Main Campus",
+        "pi": "Daniel Engebretson",
+        "year": 2026,
+        "title": "Planning: E-CORE South Dakota Research Enablement…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2638815"
+      },
+      {
         "awardee": "South Carolina Research Authority",
         "pi": "Nadim Aziz",
         "year": 2026,
@@ -1151,24 +1025,17 @@
         "year": 2026,
         "title": "Research Infrastructure: E-CORE: Research Infrastructure…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
-      },
-      {
-        "awardee": "Turtle Mountain Community College",
-        "pi": "Austin Allard",
-        "year": 2025,
-        "title": "Collaborative Research: E-CORE RII: Sustainable Programs…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438108"
       }
     ],
     "seriesNote": "",
     "sources": [
       "https://www.grants.gov/search-results-detail/357725",
       "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523/solicitation",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2638815",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539219",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539518",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539252",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2438108"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539413"
     ],
     "warnings": [],
     "notes": [
@@ -1726,7 +1593,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Mon, Nov 30, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Up to $5,750,000 per award",
@@ -1763,7 +1632,9 @@
       "https://www.grants.gov/search-results-detail/345738",
       "https://grants.nih.gov/grants/guide/rfa-files/RFA-OH-24-001.html"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": []
   },
   {
@@ -1849,7 +1720,9 @@
         "label": "ORSP Limited Review cutoff (9AM ET)",
         "date": "Fri, Nov 27, 2026"
       },
-      "warnings": []
+      "warnings": [
+        "ORSP deadline passed / contact ORSP"
+      ]
     },
     "money": {
       "amount": "Up to $370,000 per award",
@@ -1880,7 +1753,9 @@
     "sources": [
       "https://www.grants.gov/search-results-detail/364180"
     ],
-    "warnings": [],
+    "warnings": [
+      "ORSP deadline passed / contact ORSP"
+    ],
     "notes": []
   },
   {
@@ -2320,11 +2195,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Loyola University of Chicago",
-        "pi": "George Thiruvathukal",
+        "awardee": "Purdue University",
+        "pi": "James Davis",
         "year": 2025,
         "title": "Collaborative Research: Planning: CROSS: Building a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
       },
       {
         "awardee": "Virginia Polytechnic Institute and State University",
@@ -2346,7 +2221,7 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
@@ -2547,18 +2422,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612"
       },
       {
-        "awardee": "Northwestern University at Chicago",
-        "pi": "Bahador Bahmani",
-        "year": 2026,
-        "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
-      },
-      {
         "awardee": "University of Wisconsin-Madison",
         "pi": "Wenxiao Pan",
         "year": 2026,
         "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
+      },
+      {
+        "awardee": "Northwestern University at Chicago",
+        "pi": "Bahador Bahmani",
+        "year": 2026,
+        "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
       },
       {
         "awardee": "Pennsylvania State Univ University Park",
@@ -2580,8 +2455,8 @@
       "https://www.grants.gov/search-results-detail/356055",
       "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552620",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2614637"
     ],
@@ -2656,25 +2531,25 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
+        "awardee": "Mississippi State University",
+        "pi": "Mohsen Azimi",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP)…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453"
+      },
+      {
+        "awardee": "Louisiana Tech University",
+        "pi": "Collin Wick",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Research…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
+      },
+      {
         "awardee": "University of South Carolina at Columbia",
         "pi": "Lingyu Yu",
         "year": 2026,
         "title": "EPSCoR Graduate Fellowship Program (EGFP): Empowering STEM…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
-      },
-      {
-        "awardee": "Western Kentucky University",
-        "pi": "Zachary Suriano",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Experiential…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958"
-      },
-      {
-        "awardee": "University of Arkansas",
-        "pi": "Christopher Nelson",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Site in…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
       }
     ],
     "seriesNote": "",
@@ -2683,9 +2558,9 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534958",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
     ],
     "warnings": [
       "No deadline posted"
@@ -2826,18 +2701,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640"
       },
       {
-        "awardee": "University of Pennsylvania",
-        "pi": "Dustyn Roberts",
-        "year": 2025,
-        "title": "NLI: Design and Development: A Framework for the…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677"
-      },
-      {
         "awardee": "University of Wisconsin-Madison",
         "pi": "Andrea Hicks",
         "year": 2025,
         "title": "NLI: Research: Undergraduate Sustainability Engineering…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393"
+      },
+      {
+        "awardee": "University of Pennsylvania",
+        "pi": "Dustyn Roberts",
+        "year": 2025,
+        "title": "NLI: Design and Development: A Framework for the…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677"
       },
       {
         "awardee": "Northeastern University",
@@ -2859,8 +2734,8 @@
       "https://www.grants.gov/search-results-detail/350230",
       "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515547"
     ],
@@ -3038,11 +2913,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "University of California-Santa Barbara",
-        "pi": "Kathy Baylis",
+        "awardee": "University of Kansas Center for Research Inc",
+        "pi": "Reuven Hodges",
         "year": 2026,
-        "title": "Collaborative Research: GCR: A new scientific framework for…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+        "title": "Conference: KUMUNU 2026",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622402"
       }
     ],
     "seriesNote": "",
@@ -3053,7 +2928,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622402"
     ],
     "warnings": [
       "No deadline posted"
@@ -3264,11 +3139,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476"
       },
       {
-        "awardee": "University of Vermont & State Agricultural College",
-        "pi": "Yves Dubief",
+        "awardee": "University of Pennsylvania",
+        "pi": "Paulo Arratia",
         "year": 2026,
         "title": "Collaborative Research: CBET-EPSRC: Investigation of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868"
       },
       {
         "awardee": "University of Washington",
@@ -3285,7 +3160,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616567",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2539083",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2543476",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525869",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2525868",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2431113"
     ],
     "warnings": [
