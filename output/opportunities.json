@@ -290,11 +290,11 @@
     ],
     "grantees": [
       {
-        "awardee": "Kansas State University",
+        "awardee": "Lehigh University",
         "pi": "Xiaolong Guo",
         "year": 2026,
         "title": "CICI: IPAAI: XAI-Driven Data Forensics for Nuclear Edge…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613797"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406"
       },
       {
         "awardee": "University of Illinois at Urbana-Champaign",
@@ -302,13 +302,6 @@
         "year": 2026,
         "title": "CICI: IPAAI: VERITAS - VERified Infrastructure for…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693"
-      },
-      {
-        "awardee": "University of Illinois at Urbana-Champaign",
-        "pi": "Xiaojing Liao",
-        "year": 2026,
-        "title": "CICI: TCR: Enabling Next-Generation Security Operations…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
       },
       {
         "awardee": "University of Southern California",
@@ -323,21 +316,129 @@
         "year": 2026,
         "title": "CICI: TCR: Improving Computational Research Reproducibility",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
+      },
+      {
+        "awardee": "University of Illinois at Urbana-Champaign",
+        "pi": "Xiaojing Liao",
+        "year": 2026,
+        "title": "CICI: TCR: Enabling Next-Generation Security Operations…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
       }
     ],
     "seriesNote": "",
     "sources": [
       "https://www.grants.gov/search-results-detail/358004",
       "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531/solicitation",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613797",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2641406",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613693",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613950",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612992",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613388"
     ],
     "warnings": [],
     "notes": [
       "Program page funding: $8,000,000 to $12,000,000"
+    ]
+  },
+  {
+    "id": "grants.gov:364347",
+    "number": "27-504",
+    "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+    "funder": "U.S. National Science Foundation",
+    "url": "https://www.grants.gov/search-results-detail/364347",
+    "programUrl": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Mon, Feb 1, 2027",
+      "sponsorIso": "2027-02-01",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Tue, Jan 26, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Fri, Jan 29, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Up to $2,000,000 per award",
+      "amountValue": 2000000,
+      "awards": "25 awards",
+      "period": "Not stated",
+      "tiers": "The anticipated funding amount and number of awards are subject to the availability of funds."
+    },
+    "summary": ": The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment of materials for applications that strengthen the U.S. economy, national security, and enhance quality of life. DMREF is a partnership between NSF and other U.S.",
+    "eligibility": "U-M (a public university) can apply (institutions of higher education are eligible).",
+    "piEligibility": ":",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "findable, accessible, interoperable"
+      ],
+      "projects": []
+    },
+    "score": 8,
+    "officer": {
+      "name": "U.S. National Science Foundation",
+      "email": "grantsgovsupport@nsf.gov",
+      "phone": "703-292-4203"
+    },
+    "contacts": [],
+    "grantees": [
+      {
+        "awardee": "Arizona State University",
+        "pi": "Lin Li",
+        "year": 2026,
+        "title": "Collaborative Research: DMREF: Discovery and Design of…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522878"
+      },
+      {
+        "awardee": "University of Iowa",
+        "pi": "Michael Schnieders",
+        "year": 2026,
+        "title": "DMREF: Accelerated Design and De-risking of Complex Organic…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522140"
+      },
+      {
+        "awardee": "Pennsylvania State Univ University Park",
+        "pi": "Joan Redwing",
+        "year": 2026,
+        "title": "Collaborative Research: DMREF: NSF-DFG: AI-Driven Platform…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522671"
+      },
+      {
+        "awardee": "Brown University",
+        "pi": "Yue Qi",
+        "year": 2026,
+        "title": "Collaborative Research: DMREF: Anharmonicity and Defect…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522976"
+      },
+      {
+        "awardee": "Harvard University",
+        "pi": "Jennifer Lewis",
+        "year": 2026,
+        "title": "DMREF: Machine Learning-Enhanced Design and Scalable…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522538"
+      }
+    ],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/364347",
+      "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522878",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522140",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522671",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522976",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2522538"
+    ],
+    "warnings": [],
+    "notes": [
+      "Program page funding: $40,000,000"
     ]
   },
   {
@@ -444,43 +545,41 @@
     ]
   },
   {
-    "id": "grants.gov:347331",
-    "number": "23-573",
-    "title": "Archaeometry (AMTRY)",
-    "funder": "U.S. National Science Foundation",
-    "url": "https://www.grants.gov/search-results-detail/347331",
-    "programUrl": "https://www.nsf.gov/funding/opportunities/amtry-archaeometry/nsf23-573/solicitation",
-    "directorate": "",
-    "fieldsNote": "",
+    "id": "grants.gov:361448",
+    "number": "RFA-MH-28-100",
+    "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/361448",
+    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355810",
+    "directorate": "NIMH, NEI, NIA, NIAAA, NIBIB, NICHD, NIDCD, NIDA, NINDS, NCCIH",
+    "fieldsNote": "Typical fields — NIMH: mental health, neuroscience, psychology · NEI: vision research · NIA: aging research, gerontology, demography, behavioral and social science · NIAAA: alcohol research, behavioral science · NIBIB: imaging, bioengineering · …. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA, NICHD.",
     "state": "Active",
     "stateReasons": [],
     "deadline": {
-      "sponsor": "Tue, Dec 1, 2026",
-      "sponsorIso": "2026-12-01",
+      "sponsor": "Thu, Jun 24, 2027",
+      "sponsorIso": "2027-06-24",
       "loi": null,
       "firstInternal": {
         "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Wed, Nov 25, 2026"
+        "date": "Fri, Jun 18, 2027"
       },
       "limited": {
         "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Mon, Nov 30, 2026"
+        "date": "Wed, Jun 23, 2027"
       },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
+      "warnings": []
     },
     "money": {
-      "amount": "Total program funding: $600,000 to $700,000",
-      "amountValue": 700000,
-      "awards": "4 awards",
-      "period": "Not stated",
-      "tiers": "Estimated program budget, number of awards and average award size/duration are subject to the availability of funds."
+      "amount": "Application budgets need to reflect the actual needs of the proposed project.",
+      "amountValue": null,
+      "awards": "10 awards",
+      "period": "up to 5 years",
+      "tiers": "The number of awards is contingent upon NIH appropriations and the submission of a sufficient number of meritorious applications. Participating organizations intend to commit an estimated total of $4M to fund 3-4 awards per receipt date. Budget: Application budgets need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period."
     },
-    "summary": "The Archaeology Program administers an annual Archaeometry competition with a target date of December 1. The goal is to fund projects in two main categories: To develop or refine anthropologically relevant archaeometric techniques. Examples include the development of methods to identify specific types of organic residues on ceramics or development of field applicable analytic techniques.",
-    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
-    "piEligibility": "PIs and co-PIs must be researchers who have a Ph.D. or equivalent education and experience, sufficient to allow them to carry out independent basic research. PIs are encouraged to include undergraduate and graduate students in their research projects, but not as PI/co-PI or senior personnel.",
-    "inherited": "",
+    "summary": "This notice of funding opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "inherited": "Terms below come from the earlier version RFA-MH-25-110; the new notice may differ.",
     "whyFit": {
       "terms": [
         "archives"
@@ -489,38 +588,158 @@
     },
     "score": 7,
     "officer": {
-      "name": "John E. Yellen",
-      "email": "jyellen@nsf.gov",
-      "phone": "(703) 292-8759"
+      "name": "The NIH BRAIN Initiative",
+      "email": "BRAIN-Data-Programs@nih.gov",
+      "phone": null
     },
     "contacts": [
       {
-        "name": "John E. Yellen",
-        "title": "Program Director",
-        "phone": "(703) 292-8759",
-        "email": "jyellen@nsf.gov"
+        "name": "The NIH BRAIN Initiative",
+        "email": "BRAIN-Data-Programs@nih.gov"
+      }
+    ],
+    "grantees": [],
+    "seriesNote": "Earlier version: RFA-MH-25-110 (posted 2024-03-19); The scope of the proposed project should determine the project period. The maximum project period is 5 years; budget not capped",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/361448",
+      "https://www.grants.gov/grantsws/rest/opportunity/att/download/355810"
+    ],
+    "warnings": [],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO"
+    ]
+  },
+  {
+    "id": "grants.gov:359827",
+    "number": "PAR-28-030",
+    "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/359827",
+    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355790",
+    "directorate": "NICHD, NEI, NIAMS, NIMH, NINDS, NCATS, NCI",
+    "fieldsNote": "Typical fields — NICHD: child and family health, population studies, demography, developmental science · NEI: vision research · NIAMS: musculoskeletal and skin disease research · NIMH: mental health, neuroscience, psychology · NINDS: neuroscience · …. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NICHD.",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Tue, May 25, 2027",
+      "sponsorIso": "2027-05-25",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Wed, May 19, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Mon, May 24, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Up to $175,000 per award",
+      "amountValue": 175000,
+      "awards": "Not stated",
+      "period": "up to 3 years",
+      "tiers": "The number of awards is contingent upon NIH appropriations and the submission of a sufficient number of meritorious applications. Budget: Application budgets need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period."
+    },
+    "summary": "NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation.",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "inherited": "Terms below come from the earlier version PAR-23-199; the new notice may differ.",
+    "whyFit": {
+      "terms": [
+        "data sharing"
+      ],
+      "projects": []
+    },
+    "score": 6,
+    "officer": {
+      "name": "National Institute of Child Health and Human Development (NICHD)",
+      "email": "nichd_iddb_nofos@mail.nih.gov",
+      "phone": null
+    },
+    "contacts": [
+      {
+        "name": "National Institute of Child Health and Human Development (NICHD)",
+        "email": "nichd_iddb_nofos@mail.nih.gov"
+      }
+    ],
+    "grantees": [],
+    "seriesNote": "Earlier version: PAR-23-199 (posted 2023-06-06); The scope of the proposed project should determine the project period. The maximum project period is 3 years.; due dates were 2024-05-25, 2025-05-25",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/359827",
+      "https://www.grants.gov/grantsws/rest/opportunity/att/download/355790"
+    ],
+    "warnings": [],
+    "notes": [
+      "Award count: Not stated, see NOFO"
+    ]
+  },
+  {
+    "id": "grants.gov:361452",
+    "number": "RFA-NS-28-015",
+    "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/361452",
+    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355824",
+    "directorate": "NINDS, NIA",
+    "fieldsNote": "Typical fields — NINDS: neuroscience · NIA: aging research, gerontology, demography, behavioral and social science. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA.",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Fri, Feb 19, 2027",
+      "sponsorIso": "2027-02-19",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Mon, Feb 15, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Thu, Feb 18, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Up to $1,350,000 per award",
+      "amountValue": 1350000,
+      "awards": "5 awards",
+      "period": "Not stated",
+      "tiers": "The number of awards is contingent upon NIH appropriations and the submission of a sufficient number of meritorious applications. Participating organizations intend to commit an estimated total of $10,000,000 to fund five awards. Budget: Application budgets need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period."
+    },
+    "summary": "This notice of funding opportunity (NOFO) is intended to support collaborative research teams of three to six Principal Investigators (PIs) to elucidate neurodegenerative mechanisms of Alzheimer's disease-related dementias (ADRD) and better understand their mixed pathologies, etiologies, and disease heterogeneity.",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data sharing"
+      ],
+      "projects": []
+    },
+    "score": 6,
+    "officer": {
+      "name": "National Institute of Neurological Disorders and Stroke - Alzheimer's Disease-Related Dementias (ADRD) Program",
+      "email": "NINDSDONADRD@mail.nih.gov",
+      "phone": null
+    },
+    "contacts": [
+      {
+        "name": "National Institute of Neurological Disorders and Stroke - Alzheimer's Disease-Related Dementias (ADRD) Program",
+        "email": "NINDSDONADRD@mail.nih.gov"
       },
       {
-        "name": "Don Rimon",
-        "title": "Business Operations Analyst",
-        "phone": "(703) 292-2960",
-        "email": "drimon@nsf.gov"
+        "name": "National Institute on Aging (NIA)",
+        "email": "NIA-NOFO-Scientific@nih.gov"
       }
     ],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/347331",
-      "https://www.nsf.gov/funding/opportunities/amtry-archaeometry/nsf23-573/solicitation"
+      "https://www.grants.gov/search-results-detail/361452",
+      "https://www.grants.gov/grantsws/rest/opportunity/att/download/355824"
     ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO",
-      "Program page funding: $600,000 to $700,000"
-    ]
+    "warnings": [],
+    "notes": []
   },
   {
     "id": "grants.gov:363481",
@@ -587,6 +806,66 @@
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
       "Program page funding: $40,000,000 to $100,000,000"
+    ]
+  },
+  {
+    "id": "grants.gov:358826",
+    "number": "RFA-AA-28-006",
+    "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
+    "funder": "National Institutes of Health",
+    "url": "https://www.grants.gov/search-results-detail/358826",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Wed, Feb 10, 2027",
+      "sponsorIso": "2027-02-10",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Thu, Feb 4, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Tue, Feb 9, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Not stated, see announcement",
+      "amountValue": null,
+      "awards": "Not stated",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "This NOFO is for the Research Resource Cores for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. The goal is to identify mechanisms and markers for prevention and intervention.",
+    "eligibility": "U-M (a public university) can apply.",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data sharing"
+      ],
+      "projects": []
+    },
+    "score": 6,
+    "officer": {
+      "name": "National Institutes of Health",
+      "email": "NIAAA-DNB@nih.gov",
+      "phone": "301-402-2541"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "Earlier version: RFA-AA-20-012 (posted 2020-10-14)",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/358826"
+    ],
+    "warnings": [],
+    "notes": [
+      "Award ceiling: Not stated, see NOFO",
+      "Award count: Not stated, see NOFO"
     ]
   },
   {
@@ -1050,8 +1329,8 @@
     "title": "Accelerating Discovery through Partnered Research with All of Us to Analyze Participant Biospecimens (X01 Clinical Trial Not Allowed)",
     "funder": "National Institutes of Health",
     "url": "https://www.grants.gov/search-results-detail/361104",
-    "programUrl": "",
-    "directorate": "",
+    "programUrl": "https://www.grants.gov/grantsws/rest/opportunity/att/download/352263",
+    "directorate": "PRECMED",
     "fieldsNote": "",
     "state": "Active",
     "stateReasons": [],
@@ -1070,15 +1349,15 @@
       "warnings": []
     },
     "money": {
-      "amount": "Not stated, see announcement",
+      "amount": "Not Applicable. X01 resource access awards do not provide funding.",
       "amountValue": null,
       "awards": "Not stated",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
+      "period": "up to 3 years",
+      "tiers": "These awards do not provide funding. The number of awards is contingent upon the number of meritorious applications and the capacity of the All of Us Research Program. Budget: Not Applicable. X01 resource access awards do not provide funding. Project period: The scope of the proposed project should determine the project period. The maximum project period is 3 years."
     },
-    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access stored blood plasma, blood serum, and extracted DNA from the All of Us Research Program supported Biobank to advance the program's mission of accelerating health research and medical breakthroughs, enabling individualized prevention, treatment, and care for all of us.All of…",
+    "summary": "The purpose of this Program Announcement with Special Receipt, Referral, and/or Review Considerations (PAR) is to solicit applications to access stored blood plasma, blood serum, and extracted DNA from the",
     "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
+    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
     "inherited": "",
     "whyFit": {
       "terms": [
@@ -1088,15 +1367,21 @@
     },
     "score": 5,
     "officer": {
-      "name": "National Institutes of Health",
+      "name": "Innovative Collaborations and Ancillary Studies Branch",
       "email": "AoUAncillaryStudies@od.nih.gov",
-      "phone": "301-402-2541"
+      "phone": null
     },
-    "contacts": [],
+    "contacts": [
+      {
+        "name": "Innovative Collaborations and Ancillary Studies Branch",
+        "email": "AoUAncillaryStudies@od.nih.gov"
+      }
+    ],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/361104"
+      "https://www.grants.gov/search-results-detail/361104",
+      "https://www.grants.gov/grantsws/rest/opportunity/att/download/352263"
     ],
     "warnings": [],
     "notes": [
@@ -1571,73 +1856,6 @@
     ]
   },
   {
-    "id": "grants.gov:345738",
-    "number": "RFA-OH-24-001",
-    "title": "National Center for Construction Safety and Health Research and Translation (U54)",
-    "funder": "Centers for Disease Control and Prevention - ERA",
-    "url": "https://www.grants.gov/search-results-detail/345738",
-    "programUrl": "https://grants.nih.gov/grants/guide/rfa-files/RFA-OH-24-001.html",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Active",
-    "stateReasons": [],
-    "deadline": {
-      "sponsor": "Tue, Dec 1, 2026",
-      "sponsorIso": "2026-12-01",
-      "loi": null,
-      "firstInternal": {
-        "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Wed, Nov 25, 2026"
-      },
-      "limited": {
-        "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Mon, Nov 30, 2026"
-      },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
-    },
-    "money": {
-      "amount": "Up to $5,750,000 per award",
-      "amountValue": 5750000,
-      "awards": "1 award",
-      "period": "Not stated",
-      "tiers": "Budget: $5,750,000 Project period: 5"
-    },
-    "summary": "NIOSH is seeking applications from qualified organizations",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "health research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "Centers for Disease Control and Prevention",
-      "email": "SChiou@cdc.gov",
-      "phone": null
-    },
-    "contacts": [
-      {
-        "name": "Centers for Disease Control and Prevention",
-        "email": "SChiou@cdc.gov"
-      }
-    ],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/345738",
-      "https://grants.nih.gov/grants/guide/rfa-files/RFA-OH-24-001.html"
-    ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
-    "notes": []
-  },
-  {
     "id": "grants.gov:364086",
     "number": "ED-GRANTS-101526-001",
     "title": "Institute of Education Sciences (IES): National Center on Education Research (NCER): From Seedlings to Scale, Assistance Listing Number (ALN) 84.305J",
@@ -1698,40 +1916,38 @@
     ]
   },
   {
-    "id": "grants.gov:364180",
-    "number": "G27AS00083",
-    "title": "Cooperative Agreement for affiliated Partner with the Great Lakes-Northern Forest Cooperative Ecosystem Studies Unit",
-    "funder": "Geological Survey",
-    "url": "https://www.grants.gov/search-results-detail/364180",
+    "id": "grants.gov:364343",
+    "number": "PDS-TUNIS-FY2027-01",
+    "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+    "funder": "U.S. Mission to Tunisia",
+    "url": "https://www.grants.gov/search-results-detail/364343",
     "programUrl": "",
     "directorate": "",
     "fieldsNote": "",
     "state": "Active",
     "stateReasons": [],
     "deadline": {
-      "sponsor": "Mon, Nov 30, 2026",
-      "sponsorIso": "2026-11-30",
+      "sponsor": "Fri, Jan 8, 2027",
+      "sponsorIso": "2027-01-08",
       "loi": null,
       "firstInternal": {
         "label": "ORSP Full Review: send final proposal + PAF by",
-        "date": "Tue, Nov 24, 2026"
+        "date": "Mon, Jan 4, 2027"
       },
       "limited": {
         "label": "ORSP Limited Review cutoff (9AM ET)",
-        "date": "Fri, Nov 27, 2026"
+        "date": "Thu, Jan 7, 2027"
       },
-      "warnings": [
-        "ORSP deadline passed / contact ORSP"
-      ]
+      "warnings": []
     },
     "money": {
-      "amount": "Up to $370,000 per award",
-      "amountValue": 370000,
-      "awards": "1 award",
+      "amount": "Up to $200,000 per award",
+      "amountValue": 200000,
+      "awards": "6 awards",
       "period": "Not stated",
-      "tiers": "$1 to $370,000 per award"
+      "tiers": "$10,000 to $200,000 per award"
     },
-    "summary": "This Notice of Funding Opportunity (NOFO) is for a U.S. Geological Survey (USGS) National and Regional Climate Adaptation Science Center (NRCASC) competitive research financial assistance award to a CESU partner.",
+    "summary": "The Public Diplomacy Section (PDS) of U.S. Embassy Tunis invites proposals for results-oriented programs that support one or more of the following priority areas (subject to availability of funds): o Strengthening U.S.",
     "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
     "piEligibility": "",
     "inherited": "",
@@ -1743,19 +1959,17 @@
     },
     "score": 4,
     "officer": {
-      "name": "Geological Survey",
-      "email": "rachel_miller@ios.doi.gov",
-      "phone": "916-278-9331"
+      "name": "Kaouthar Ben Mohamed\nGrantor",
+      "email": "benmohamedk@state.gov",
+      "phone": "0021671107266"
     },
     "contacts": [],
     "grantees": [],
     "seriesNote": "",
     "sources": [
-      "https://www.grants.gov/search-results-detail/364180"
+      "https://www.grants.gov/search-results-detail/364343"
     ],
-    "warnings": [
-      "ORSP deadline passed / contact ORSP"
-    ],
+    "warnings": [],
     "notes": []
   },
   {
@@ -1816,6 +2030,63 @@
     "notes": [
       "Award count: Not stated, see NOFO"
     ]
+  },
+  {
+    "id": "grants.gov:364346",
+    "number": "EPA-OA-OASES-26-13",
+    "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+    "funder": "Environmental Protection Agency",
+    "url": "https://www.grants.gov/search-results-detail/364346",
+    "programUrl": "",
+    "directorate": "",
+    "fieldsNote": "",
+    "state": "Active",
+    "stateReasons": [],
+    "deadline": {
+      "sponsor": "Wed, Feb 3, 2027",
+      "sponsorIso": "2027-02-03",
+      "loi": null,
+      "firstInternal": {
+        "label": "ORSP Full Review: send final proposal + PAF by",
+        "date": "Thu, Jan 28, 2027"
+      },
+      "limited": {
+        "label": "ORSP Limited Review cutoff (9AM ET)",
+        "date": "Tue, Feb 2, 2027"
+      },
+      "warnings": []
+    },
+    "money": {
+      "amount": "Up to $1,000,000 per award",
+      "amountValue": 1000000,
+      "awards": "2 awards",
+      "period": "Not stated",
+      "tiers": "No tiers stated"
+    },
+    "summary": "The U.S.",
+    "eligibility": "U-M’s applicant type is not listed (check the eligibility text in the announcement).",
+    "piEligibility": "",
+    "inherited": "",
+    "whyFit": {
+      "terms": [
+        "data infrastructure"
+      ],
+      "projects": []
+    },
+    "score": 3,
+    "officer": {
+      "name": "Elizabeth  January\nProgram Analyst",
+      "email": "lagrenadefinch.ariana@epa.gov",
+      "phone": "202-564-1584"
+    },
+    "contacts": [],
+    "grantees": [],
+    "seriesNote": "",
+    "sources": [
+      "https://www.grants.gov/search-results-detail/364346"
+    ],
+    "warnings": [],
+    "notes": []
   },
   {
     "id": "grants.gov:364221",
@@ -2071,68 +2342,6 @@
     ]
   },
   {
-    "id": "grants.gov:361448",
-    "number": "RFA-MH-28-100",
-    "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/361448",
-    "programUrl": "",
-    "directorate": "NIMH, NEI, NIA, NIAAA, NIBIB, NICHD, NIDCD, NIDA, NINDS, NCCIH, OBSSR",
-    "fieldsNote": "Typical fields — NIMH: mental health, neuroscience, psychology · NEI: vision research · NIA: aging research, gerontology, demography, behavioral and social science · NIAAA: alcohol research, behavioral science · NIBIB: imaging, bioengineering · …. Direct fit for ICPSR’s social-science field. ICPSR has held NIH awards from NIA, NICHD.",
-    "state": "Awaiting posting",
-    "stateReasons": [
-      "Forecasted: not yet posted",
-      "No deadline posted"
-    ],
-    "deadline": {
-      "sponsor": "No deadline posted",
-      "sponsorIso": null,
-      "loi": null,
-      "firstInternal": null,
-      "limited": null,
-      "warnings": [
-        "No deadline posted"
-      ]
-    },
-    "money": {
-      "amount": "Application budgets are not limited but need to reflect the actual needs of the proposed project.",
-      "amountValue": null,
-      "awards": "Not stated",
-      "period": "up to 5 years",
-      "tiers": "Issuing IC and partner components intend to commit an estimated total of $4 million to fund 3-4 awards at each receipt date. It is expected that costs will be substantially higher after the first year of these awards. Budget: Application budgets are not limited but need to reflect the actual needs of the proposed project. Project period: The scope of the proposed project should determine the project period. The maximum project period is 5 years"
-    },
-    "summary": "This Notice of Funding Opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s) (PD(s)/PI(s)) is invited to work with their organization to develop an application",
-    "inherited": "Terms below come from the earlier version RFA-MH-25-110; the new notice may differ.",
-    "whyFit": {
-      "terms": [
-        "archives"
-      ],
-      "projects": []
-    },
-    "score": 7,
-    "officer": {
-      "name": null,
-      "email": null,
-      "phone": null
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "Earlier version: RFA-MH-25-110 (posted 2024-03-19); The scope of the proposed project should determine the project period. The maximum project period is 5 years; budget not capped",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/361448"
-    ],
-    "warnings": [
-      "No deadline posted"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO",
-      "Program officer: Not stated, see NOFO"
-    ]
-  },
-  {
     "id": "grants.gov:358684",
     "number": "PD-25-275Y",
     "title": "The Research on Research Security Program (RoRS)",
@@ -2195,11 +2404,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044"
       },
       {
-        "awardee": "Purdue University",
-        "pi": "James Davis",
+        "awardee": "Loyola University of Chicago",
+        "pi": "George Thiruvathukal",
         "year": 2025,
         "title": "Collaborative Research: Planning: CROSS: Building a…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309"
       },
       {
         "awardee": "Virginia Polytechnic Institute and State University",
@@ -2221,7 +2430,7 @@
       "https://www.grants.gov/search-results-detail/358684",
       "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537044",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537308",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537309",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537450",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537398"
     ],
@@ -2422,18 +2631,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612"
       },
       {
-        "awardee": "University of Wisconsin-Madison",
-        "pi": "Wenxiao Pan",
-        "year": 2026,
-        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
-      },
-      {
         "awardee": "Northwestern University at Chicago",
         "pi": "Bahador Bahmani",
         "year": 2026,
         "title": "CDS&E: Data-driven Discovery of Multiscale Failure Dynamics…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054"
+      },
+      {
+        "awardee": "University of Wisconsin-Madison",
+        "pi": "Wenxiao Pan",
+        "year": 2026,
+        "title": "CDS&E: Collaborative Research: Unlocking the Power of…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
       },
       {
         "awardee": "Pennsylvania State Univ University Park",
@@ -2455,8 +2664,8 @@
       "https://www.grants.gov/search-results-detail/356055",
       "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552612",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551054",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552620",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2614637"
     ],
@@ -2531,13 +2740,6 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534"
       },
       {
-        "awardee": "Mississippi State University",
-        "pi": "Mohsen Azimi",
-        "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP)…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453"
-      },
-      {
         "awardee": "Louisiana Tech University",
         "pi": "Collin Wick",
         "year": 2026,
@@ -2545,11 +2747,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255"
       },
       {
-        "awardee": "University of South Carolina at Columbia",
-        "pi": "Lingyu Yu",
+        "awardee": "Mississippi State University",
+        "pi": "Mohsen Azimi",
         "year": 2026,
-        "title": "EPSCoR Graduate Fellowship Program (EGFP): Empowering STEM…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+        "title": "EPSCoR Graduate Fellowship Program (EGFP)…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453"
+      },
+      {
+        "awardee": "University of Arkansas",
+        "pi": "Christopher Nelson",
+        "year": 2026,
+        "title": "EPSCoR Graduate Fellowship Program (EGFP): Site in…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
       }
     ],
     "seriesNote": "",
@@ -2558,9 +2767,9 @@
       "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580/solicitation",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535322",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2624534",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535255",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535164"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535453",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535438"
     ],
     "warnings": [
       "No deadline posted"
@@ -2701,18 +2910,18 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640"
       },
       {
-        "awardee": "University of Wisconsin-Madison",
-        "pi": "Andrea Hicks",
-        "year": 2025,
-        "title": "NLI: Research: Undergraduate Sustainability Engineering…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393"
-      },
-      {
         "awardee": "University of Pennsylvania",
         "pi": "Dustyn Roberts",
         "year": 2025,
         "title": "NLI: Design and Development: A Framework for the…",
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677"
+      },
+      {
+        "awardee": "University of Wisconsin-Madison",
+        "pi": "Andrea Hicks",
+        "year": 2025,
+        "title": "NLI: Research: Undergraduate Sustainability Engineering…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393"
       },
       {
         "awardee": "Northeastern University",
@@ -2722,11 +2931,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355"
       },
       {
-        "awardee": "Virginia Polytechnic Institute and State University",
-        "pi": "Mark Huerta",
+        "awardee": "Rochester Institute of Tech",
+        "pi": "Ashish Agrawal",
         "year": 2025,
         "title": "Collaborative Research: Faculty and Student Practices that…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515547"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
       }
     ],
     "seriesNote": "",
@@ -2734,10 +2943,10 @@
       "https://www.grants.gov/search-results-detail/350230",
       "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533640",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2533677",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2502393",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2516355",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515547"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2515548"
     ],
     "warnings": [
       "No deadline posted"
@@ -2913,11 +3122,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735"
       },
       {
-        "awardee": "University of Kansas Center for Research Inc",
-        "pi": "Reuven Hodges",
+        "awardee": "University of California-Santa Barbara",
+        "pi": "Kathy Baylis",
         "year": 2026,
-        "title": "Conference: KUMUNU 2026",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622402"
+        "title": "Collaborative Research: GCR: A new scientific framework for…",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
       }
     ],
     "seriesNote": "",
@@ -2928,7 +3137,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629216",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2628011",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2613735",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2622402"
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2617909"
     ],
     "warnings": [
       "No deadline posted"
@@ -3022,11 +3231,11 @@
         "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547"
       },
       {
-        "awardee": "Washington University",
-        "pi": "Daniel Butler",
+        "awardee": "Emory University",
+        "pi": "Joseph Sutherland",
         "year": 2025,
         "title": "Collaborative Research: The State of the State: Archival…",
-        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209"
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210"
       },
       {
         "awardee": "University of Illinois at Chicago",
@@ -3043,7 +3252,7 @@
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2554173",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445924",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546547",
-      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529209",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2529210",
       "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534667"
     ],
     "warnings": [
@@ -3293,66 +3502,6 @@
       "Award ceiling: Not stated, see NOFO",
       "Award count: Not stated, see NOFO",
       "Program officer: Not stated, see NOFO"
-    ]
-  },
-  {
-    "id": "grants.gov:360883",
-    "number": "PAR-27-056",
-    "title": "Limited Competition: Institutional Development Award (IDeA) for Clinical & Translational Research (CTR) (P30 - CT Optional)",
-    "funder": "National Institutes of Health",
-    "url": "https://www.grants.gov/search-results-detail/360883",
-    "programUrl": "",
-    "directorate": "",
-    "fieldsNote": "",
-    "state": "Awaiting posting",
-    "stateReasons": [
-      "Placeholder deadline (more than 2 years out)"
-    ],
-    "deadline": {
-      "sponsor": "No deadline posted",
-      "sponsorIso": null,
-      "loi": null,
-      "firstInternal": null,
-      "limited": null,
-      "warnings": [
-        "No deadline posted"
-      ]
-    },
-    "money": {
-      "amount": "Not stated, see announcement",
-      "amountValue": null,
-      "awards": "Not stated",
-      "period": "Not stated",
-      "tiers": "No tiers stated"
-    },
-    "summary": "The Institutional Development Award (IDeA) program develops biomedical research capacity in states that have historically received low levels of NIH funding (IDeA states). The IDeA Clinical & Translational Research (CTR) program supports two programmatic tracks to build clinical and translational (C&T) research capacity to enable research on diseases and health challenges prevalent in IDeA states.",
-    "eligibility": "U-M (a public university) can apply.",
-    "piEligibility": "",
-    "inherited": "",
-    "whyFit": {
-      "terms": [
-        "health research"
-      ],
-      "projects": []
-    },
-    "score": 5,
-    "officer": {
-      "name": "National Institutes of Health",
-      "email": "NIGMS_IDeA-CTR@mail.nih.gov",
-      "phone": "301-402-2541"
-    },
-    "contacts": [],
-    "grantees": [],
-    "seriesNote": "",
-    "sources": [
-      "https://www.grants.gov/search-results-detail/360883"
-    ],
-    "warnings": [
-      "No deadline posted"
-    ],
-    "notes": [
-      "Award ceiling: Not stated, see NOFO",
-      "Award count: Not stated, see NOFO"
     ]
   },
   {
